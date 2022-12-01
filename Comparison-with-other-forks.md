@@ -1,4 +1,4 @@
-Below is a comparison of which patches from other forks are included or replaced in Gale.
+Below is a comparison with other forks.
 
 ✅ = Included in Gale, or a feature in Gale already does the same<br>
 🟦 = Unnecessary: no need to add
