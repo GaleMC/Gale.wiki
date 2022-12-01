@@ -1,3 +1,3 @@
-Welcome to the Gale wiki!
+Welcome to Gale!
 
-You can see a comparison to other forks [here](https://github.com/GaleMC/Gale/wiki/Comparison-to-other-forks).
+See a comparison to other forks [here](https://github.com/GaleMC/Gale/wiki/Comparison-to-other-forks).
