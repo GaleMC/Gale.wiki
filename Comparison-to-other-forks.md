@@ -2,10 +2,12 @@ Below is a comparison of which patches from other forks are included or replaced
 
 ## Patina
 
-| Commit (as of <i>1/12/2022</i>) ||
+(as of <i>1/12/2022</i>)
+
+| Server ||
 |-|-|
 pufferfish Server Changes commit 5e6e1adeaeea640f097b826ca092130991e52d47 | [Partial](#pufferfish)
-purpur Server Changes commit 513f3bbedf663b46c1fc76cef469e804c4afc073 | [Partial](#purpur)
+purpur Server Changes commit 513f3bbedf663b46c1fc76cef469e804c4afc073 | Partial
 EmpireCraft Server Changes commit e15007e4385c5852bfe25e4b17ce5db29638a9be | Partial
 Build changes | ✅
 (Akarin) Swaps the predicate order of collision | ✅
@@ -19,7 +21,9 @@ relocate
 
 ## Mirai
 
-| Commit (as of <i>1/12/2022</i>) ||
+(as of <i>1/12/2022</i>)
+
+| Server ||
 |-|-|
 Mirai Branding Changes | ✅
 Mirai Configuration | ✅
@@ -130,8 +134,55 @@ Multithreaded Tracker
 
 ## Airplane
 
-## Purpur
-
 ## Pufferfish
+
+(as of <i>1/12/2022</i>)
+
+| Server ||
+|-|-|
+Pufferfish branding | ✅
+Pufferfish Utils
+Pufferfish Config and Command | ✅
+Add SIMD utilities | ✅
+Add Sentry
+Add option to disable books
+Optimize entity coordinate key | ✅
+Optimize suffocation | ✅
+Optimize mob spawning
+Disable Paper timings by default | ✅
+Strip raytracing for EntityLiving#hasLineOfSight | ✅
+Simpler ShapelessRecipes comparison for Vanilla | ✅
+Reduce projectile chunk loading | ✅
+Only check for spooky season once an hour | ✅
+Move ThreadUnsafeRandom Initialization | ✅
+Optimize random calls in chunk ticking | ✅
+Dynamic Activation of Brain
+Reduce chunk loading & lookups | ✅
+Skip POI finding if stuck in vehicle | ✅
+Flare Profiler
+Remove iterators from inventory contains | ✅
+Early return optimization for target finding | ✅
+More debug for plugins not shutting down tasks | ✅
+Improve fluid direction caching | ✅
+Cache climbing check for activation | ✅
+Config to disable method profiler | ✅
+Use array for gamerule storage | ✅
+Make EntityCollisionContext a live representation | ✅
+Improve container checking with a bitset | ✅
+Better checking for useless move packets | ✅
+Patch Paper to use fast item merge raytracing | ✅
+Use aging cache for biome temperatures | ✅
+Ensure level height is inlined | ✅
+Use thread unsafe random for mob spawning | ✅
+Remove streams and iterators from range check | ✅
+Remove streams from getting nearby players | ✅
+Skip cloning loot parameters | ✅
+Fix Paper#6045, block goal shouldn't load chunks | ✅
+Reduce entity allocations | ✅
+Remove lambda from ticking guard | ✅
+Reduce entity fluid lookups if no fluids | ✅
+Throttle goal selector during inactive ticking
+Entity TTL
+Add option to disable out-of-order chat
 
 ## Petal
