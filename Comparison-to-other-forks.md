@@ -1,5 +1,8 @@
 Below is a comparison of which patches from other forks are included or replaced in Gale.
 
+✅ = Included in Gale, or a feature in Gale already does the same<br>
+🟦 = Unnecessary: no need to add
+
 ## Patina
 
 (as of <i>1/12/2022</i>)
@@ -12,12 +15,12 @@ EmpireCraft Server Changes commit e15007e4385c5852bfe25e4b17ce5db29638a9be | Par
 Build changes | ✅
 (Akarin) Swaps the predicate order of collision | ✅
 add Purpur to timings report | ✅
-hardcode 1.19.2-R0.1-SNAPSHOT
+hardcode 1.19.2-R0.1-SNAPSHOT | 🟦
 remove TickTask | ✅
-Remove VersionFetcher
+Remove VersionFetcher | 🟦
 don't create new random instance | ✅
 completely remove bootstrapExecutor | ✅
-relocate
+relocate | 🟦
 
 ## Mirai
 
@@ -27,7 +30,7 @@ relocate
 |-|-|
 Mirai Branding Changes | ✅
 Mirai Configuration | ✅
-Time Utilities
+Time Utilities | 🟦
 Reduce constants allocations | ✅
 lithium: fast util
 lithium: HashedReferenceList
@@ -55,7 +58,7 @@ End gateway should check if entity can use portal | ✅
 Arrows should not reset despawn counter | ✅
 Spread out and optimise player list ticksSpread out and optimise player list ticks | ✅
 Fix vanilla command permission handler
-MC-147659 - Fix non black cats spawning in swamp huts
+MC-147659 - Fix non black cats spawning in swamp huts | ✅
 Fix rotating UP/DOWN CW and CCW
 Fix 'outdated server' showing in ping before server fully boots | ✅
 Dont send useless entity packets
@@ -73,6 +76,7 @@ lithium: cached hashcode | ✅
 PaperPR Fix CME in CraftPersistentDataTypeRegistry
 lithium: store gamerules in fastutil hashmap | ✅
 carpetfixes: BiomeAccess prediction
+Configurable enchantment table book animation tick | 🟦
 Skip cloning loot parameters | ✅
 lithium: precompute shape arrays | ✅
 Fix MC-121706 | ✅
@@ -90,13 +94,13 @@ Set item stuck sleep to 15 ticks
 Smarter statistics ticking | ✅
 some entity micro opts | ✅
 Dont eat blocks in non ticking chunks | ✅
-Fast speed check
+Fast speed check | ✅
 lithium: cache iterate outwards
 lithium: ai.raid | ✅
 lithium: block.moving_block_shapes | ✅
 lithium: shapes.blockstate_cache | ✅
 lithium: gen | ✅
-PaperPR Add more collision code skipping logic
+PaperPR Add more collision code skipping logic | ✅
 vmp: use linked map for entity trackers for faster iteration | ✅
 c2me: reduce_allocs
 lithium: ai.sensor.secondary_poi
@@ -133,6 +137,49 @@ Async Pathfinding
 Multithreaded Tracker
 
 ## Airplane
+
+(as of <i>1/12/2022</i>)
+
+| Server ||
+|-|-|
+MC-Dev Fixes | ✅
+Airplane Branding Changes | ✅
+Disable Paper timings by default | ✅
+Airplane Configuration | ✅
+Strip raytracing for EntityLiving#hasLineOfSight | ✅
+Simpler ShapelessRecipes comparison for Vanilla | ✅
+Reduce projectile chunk loading | ✅
+Only check for spooky season once an hour | ✅
+Optimize random calls in chunk ticking | ✅
+Dynamic Activation of Brain
+Reduce chunk loading & lookups | ✅
+Skip POI finding if stuck in vehicle | ✅
+Airplane Profiler
+Remove iterators from inventory contains | ✅
+Early return optimization for target finding | ✅
+More debug for plugins not shutting down tasks | ✅
+Improve fluid direction caching | ✅
+Cache climbing check for activation | ✅
+Config to disable method profiler | ✅
+Use array for gamerule storage | ✅
+Make EntityCollisionContext a live representation | ✅
+Improve container checking with a bitset | ✅
+Better checking for useless move packets | ✅
+Patch Paper to use fast item merge raytracing | ✅
+Use aging cache for biome temperatures | ✅
+Ensure level height is inlined | ✅
+Use thread unsafe random for mob spawning | ✅
+Remove streams and iterators from range check | ✅
+Remove streams from getting nearby players | ✅
+Skip cloning loot parameters | ✅
+Fix Paper#6045, block goal shouldn't load chunks | ✅
+Quicker sequencing of futures for chunk gen
+Reduce entity allocations | ✅
+Remove lambda from ticking guard | ✅
+Reduce entity fluid lookups if no fluids | ✅
+Collision cache
+Use normal context, which is already lazy
+Sentry Logging Support
 
 ## Pufferfish
 
@@ -186,3 +233,11 @@ Entity TTL
 Add option to disable out-of-order chat
 
 ## Petal
+
+| Server ||
+|-|-|
+conf: brand server to petal | ✅
+feat: async path processing
+feat: multithreaded tracker
+feat: reduce work done by game event system
+feat: reduce sensor work
