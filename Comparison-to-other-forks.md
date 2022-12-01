@@ -1,0 +1,1 @@
+Below is a comparison of which patches from other forks are included or replaced in Gale.
