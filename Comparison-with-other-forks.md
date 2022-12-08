@@ -1,7 +1,11 @@
 Below is a comparison with other forks.
 
-✅ = Included in Gale, or a feature in Gale already does the same<br>
-🟦 = Unnecessary: no need to add
+✅ = Included in Gale, or a feature in Gale already does the same
+<br>
+⬜ = Not included yet, but will be later
+<br>
+<br>
+🟦 = Will not be added in the foreseeable future (usually because it is pointless or problematic)
 
 ## Patina
 
@@ -34,7 +38,7 @@ Time Utilities | 🟦
 Reduce constants allocations | ✅
 lithium: fast util
 lithium: HashedReferenceList
-lithium: CompactSineLUT
+lithium: CompactSineLUT | 🟦
 lithium: fast retrieval
 Add last tick time API | ✅
 Add config for logging login location
@@ -47,9 +51,9 @@ Don't create new random instance | ✅
 Completely remove bootstrapExecutor | ✅
 Use LinkedBlockingDeque in IAsyncTaskHandler
 Use MCUtil.asyncExecutor for MAIN_WORKER_EXECUTOR in SystemUtils | ✅
-Remove 'sync-chunk-writes' in server.properties
+Remove 'sync-chunk-writes' in server.properties | 🟦
 Remove Spigot tick limiter
-Configurable flight checks
+Configurable flight checks | 🟦
 Don't save Fireworks
 Do not drop items from Give command
 Do not process chat/commands before player has joined | ✅
@@ -108,7 +112,7 @@ Fix tick function tag running before load
 lithium: suffocation
 Optimize default values for configs
 Fix hunger saturation depleting on peaceful
-Fix mobs attacking themselves
+Fix mobs attacking themselves | ⬜
 Fix brewing stands resetting their brewTime when being unloaded
 lithium: world.tick_scheduler
 Save Json list asynchronously
@@ -119,8 +123,8 @@ Use more fastutil data structures
 Optimize `Math.round` and `Math.hypot` functions
 Faster Sheep.getOffspringColor
 PaperPR Optimize VarInts
-reduce work done by game event system
-reduce sensor work
+reduce work done by game event system | ⬜
+reduce sensor work | ⬜
 Configurable chat message signatures
 PaperPR Fix exact choice recipe book clicks
 Fix MC-238526 | ✅
@@ -133,8 +137,8 @@ Don't double save the json lists
 Don't wander into non-ticking chunks | ✅
 Optimize CraftServer.getWorld(UUID)
 Configurable mobs from spawners picking up loot
-Async Pathfinding
-Multithreaded Tracker
+Async Pathfinding | ⬜
+Multithreaded Tracker | ⬜
 
 ## Airplane
 
@@ -151,7 +155,7 @@ Simpler ShapelessRecipes comparison for Vanilla | ✅
 Reduce projectile chunk loading | ✅
 Only check for spooky season once an hour | ✅
 Optimize random calls in chunk ticking | ✅
-Dynamic Activation of Brain
+Dynamic Activation of Brain | ⬜
 Reduce chunk loading & lookups | ✅
 Skip POI finding if stuck in vehicle | ✅
 Airplane Profiler
@@ -188,14 +192,14 @@ Sentry Logging Support
 | Server ||
 |-|-|
 Pufferfish branding | ✅
-Pufferfish Utils
+Pufferfish Utils | 🟦
 Pufferfish Config and Command | ✅
 Add SIMD utilities | ✅
 Add Sentry
 Add option to disable books
 Optimize entity coordinate key | ✅
 Optimize suffocation | ✅
-Optimize mob spawning
+Optimize mob spawning | ⬜
 Disable Paper timings by default | ✅
 Strip raytracing for EntityLiving#hasLineOfSight | ✅
 Simpler ShapelessRecipes comparison for Vanilla | ✅
@@ -203,7 +207,7 @@ Reduce projectile chunk loading | ✅
 Only check for spooky season once an hour | ✅
 Move ThreadUnsafeRandom Initialization | ✅
 Optimize random calls in chunk ticking | ✅
-Dynamic Activation of Brain
+Dynamic Activation of Brain | ⬜
 Reduce chunk loading & lookups | ✅
 Skip POI finding if stuck in vehicle | ✅
 Flare Profiler
@@ -228,8 +232,8 @@ Fix Paper#6045, block goal shouldn't load chunks | ✅
 Reduce entity allocations | ✅
 Remove lambda from ticking guard | ✅
 Reduce entity fluid lookups if no fluids | ✅
-Throttle goal selector during inactive ticking
-Entity TTL
+Throttle goal selector during inactive ticking | ⬜
+Entity TTL | ⬜
 Add option to disable out-of-order chat
 
 ## Petal
@@ -237,7 +241,7 @@ Add option to disable out-of-order chat
 | Server ||
 |-|-|
 conf: brand server to petal | ✅
-feat: async path processing
-feat: multithreaded tracker
-feat: reduce work done by game event system
-feat: reduce sensor work
+feat: async path processing | ⬜
+feat: multithreaded tracker | ⬜
+feat: reduce work done by game event system | ⬜
+feat: reduce sensor work | ⬜
