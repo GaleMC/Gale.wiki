@@ -86,7 +86,7 @@ lithium: cached hashcode | 🟢
 PaperPR Fix CME in CraftPersistentDataTypeRegistry
 lithium: store gamerules in fastutil hashmap | 🟢
 carpetfixes: BiomeAccess prediction
-Configurable enchantment table book animation tick || 🟠
+Configurable enchantment table book animation tick || 🟡
 Skip cloning loot parameters | 🟢
 lithium: precompute shape arrays | 🟢
 Fix MC-121706 | 🟢
