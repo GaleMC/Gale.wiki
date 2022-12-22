@@ -1,4 +1,4 @@
-Below is a comparison with other forks.
+Below is a comparison with other forks. Gale aims to include all the good patches other forks have, with added configuration options if gameplay is affected. Unnecessary or risky patches will not be added.
 
 🟢 = Added<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;(or a feature in Gale already does the same)
@@ -7,11 +7,11 @@ Below is a comparison with other forks.
 <br>
 <br>
 <b>Will not be added</b>:<br>
-🔴 = Patch is problematic
-<br>
-🟠 = Can have undesirable negative effects
-<br>
 🟡 = Unnecessary
+<br>
+🟠 = Bad idea: can have negative effects
+<br>
+🔴 = Bad idea: patch is problematic
 
 ## Patina
 
@@ -25,9 +25,9 @@ EmpireCraft Server Changes commit e15007e4385c5852bfe25e4b17ce5db29638a9be | Par
 Build changes | 🟢
 (Akarin) Swaps the predicate order of collision | 🟢
 add Purpur to timings report | 🟢
-hardcode 1.19.2-R0.1-SNAPSHOT || 🟡
+hardcode 1.19.3-R0.1-SNAPSHOT || 🟡
 remove TickTask | 🟢
-Remove VersionFetcher || 🟡
+Remove VersionFetcher || 🟠
 don't create new random instance | 🟢
 completely remove bootstrapExecutor | 🟢
 relocate || 🟠
@@ -39,7 +39,7 @@ jettpack API Changes commit 6fd037c4507363ea0c35b4cb9727a1b2c33242b9 | 🟢
 purpur API Changes commit 513f3bbedf663b46c1fc76cef469e804c4afc073 || 🟡
 Purpur dependencies || 🟡
 Suspected plugins report
-Remove VersionFetcher || 🟡
+Remove VersionFetcher || 🟠
 disable AnnotationTest || 🟡
 
 ## Mirai
