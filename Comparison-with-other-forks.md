@@ -15,7 +15,7 @@ Below is a comparison with other forks.
 
 ## Patina
 
-(as of <i>1/12/2022</i>)
+(as of <i>22/12/2022</i>)
 
 | Server |||
 |-|-|-|
@@ -32,9 +32,19 @@ don't create new random instance | 🟢
 completely remove bootstrapExecutor | 🟢
 relocate || 🟠
 
+| API |||
+|-|-|-|
+pufferfish API Changes commit 9771bd7e692b5f4133e5846123c2f3a9c315e75f | [Partial](#pufferfish)
+jettpack API Changes commit 6fd037c4507363ea0c35b4cb9727a1b2c33242b9 | 🟢
+purpur API Changes commit 513f3bbedf663b46c1fc76cef469e804c4afc073 || 🟡
+Purpur dependencies || 🟡
+Suspected plugins report
+Remove VersionFetcher || 🟡
+disable AnnotationTest || 🟡
+
 ## Mirai
 
-(as of <i>1/12/2022</i>)
+(as of <i>22/12/2022</i>)
 
 | Server |||
 |-|-|-|
@@ -146,9 +156,21 @@ Configurable mobs from spawners picking up loot
 Async Pathfinding | ⚪
 Multithreaded Tracker | ⚪
 
+| API |||
+|-|-|-|
+Mirai Configuration | 🟢
+Disable reload command || 🟠
+Add last tick time API | 🟢
+Optimize Spigot event bus | ⚪
+Skip event if no listeners | 🟢
+disable AnnotationTest || 🟡
+Lobotomize stuck villagers
+Set multiple Team settings at once
+Smooth Teleports
+
 ## Airplane
 
-(as of <i>1/12/2022</i>)
+(as of <i>22/12/2022</i>)
 
 | Server |||
 |-|-|-|
@@ -191,9 +213,14 @@ Collision cache
 Use normal context, which is already lazy
 Sentry Logging Support
 
+| API |||
+|-|-|-|
+Expose findClass for profiler
+Ignore lookups if closed
+
 ## Pufferfish
 
-(as of <i>1/12/2022</i>)
+(as of <i>22/12/2022</i>)
 
 | Server |||
 |-|-|-|
@@ -242,7 +269,17 @@ Throttle goal selector during inactive ticking | ⚪
 Entity TTL | ⚪
 Add option to disable out-of-order chat
 
+| API |||
+|-|-|-|
+Add Sentry
+Expose findClass for profiler
+Ignore lookups if closed
+Add SIMD utilities | 🟢
+Optimize map rendering | 🟢
+
 ## Petal
+
+(as of <i>22/12/2022</i>)
 
 | Server |||
 |-|-|-|
