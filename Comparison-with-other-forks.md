@@ -127,17 +127,17 @@ lithium: ai.sensor.secondary_poi
 Fix tick function tag running before load
 lithium: suffocation
 Optimize default values for configs
-Fix hunger saturation depleting on peaceful
-Fix mobs attacking themselves | ⚪
-Fix brewing stands resetting their brewTime when being unloaded
+Fix hunger saturation depleting on peaceful | 🟢
+Fix mobs attacking themselves | 🟢
+Fix brewing stands resetting their brewTime when being unloaded | 🟢
 lithium: world.tick_scheduler
 Save Json list asynchronously
 Swaps the predicate order of collision | 🟢
-Fix head rotation packet spam
-Cache block break animation packet
-Use more fastutil data structures
+Fix head rotation packet spam | 🟢
+Cache block break animation packet | 🟢
+Use more fastutil data structures | 🟢
 Optimize `Math.round` and `Math.hypot` functions
-Faster Sheep.getOffspringColor
+Faster Sheep.getOffspringColor | 🟢
 PaperPR Optimize VarInts
 reduce work done by game event system | ⚪
 reduce sensor work | ⚪
