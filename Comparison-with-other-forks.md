@@ -44,7 +44,7 @@ disable AnnotationTest || 🟡
 
 ## Mirai
 
-(as of <i>22/12/2022</i>)
+(as of <i>24/12/2022</i>)
 
 | Server |||
 |-|-|-|
@@ -170,7 +170,7 @@ Smooth Teleports
 
 ## Airplane
 
-(as of <i>22/12/2022</i>)
+(as of <i>24/12/2022</i>)
 
 | Server |||
 |-|-|-|
