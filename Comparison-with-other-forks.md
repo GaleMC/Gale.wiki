@@ -44,7 +44,7 @@ disable AnnotationTest || 🟡
 
 ## Mirai
 
-(as of <i>25/12/2022</i>)
+(as of <i>26/12/2022</i>)
 
 | Server |||
 |-|-|-|
@@ -57,12 +57,12 @@ lithium: HashedReferenceList
 lithium: CompactSineLUT || 🟠
 lithium: fast retrieval
 Add last tick time API | 🟢
-Add config for logging login location
-Global Eula file
+Add config for logging login location | 🟢
+Global Eula file | 🟢
 Stop wasting resources on JsonList#get
 Configurable max bees in hive
 Remove TickTask | 🟢
-Make a field final
+Make a field final || 🟡
 Don't create new random instance | 🟢
 Completely remove bootstrapExecutor | 🟢
 Use LinkedBlockingDeque in IAsyncTaskHandler
