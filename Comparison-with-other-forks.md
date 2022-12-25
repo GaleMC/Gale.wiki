@@ -44,7 +44,7 @@ disable AnnotationTest || 🟡
 
 ## Mirai
 
-(as of <i>24/12/2022</i>)
+(as of <i>25/12/2022</i>)
 
 | Server |||
 |-|-|-|
@@ -123,7 +123,7 @@ lithium: gen | 🟢
 PaperPR Add more collision code skipping logic | 🟢
 vmp: use linked map for entity trackers for faster iteration | 🟢
 c2me: reduce_allocs
-lithium: ai.sensor.secondary_poi
+lithium: ai.sensor.secondary_poi | 🟢
 Fix tick function tag running before load
 lithium: suffocation
 Optimize default values for configs
@@ -149,9 +149,9 @@ Fix legacy colors in console | 🟢
 Set multiple Team settings at once
 Smooth Teleports
 Unfreeze MappedRegistry
-Don't double save the json lists
+Don't double save the json lists | 🟢
 Don't wander into non-ticking chunks | 🟢
-Optimize CraftServer.getWorld(UUID)
+Optimize CraftServer.getWorld(UUID) | 🟢
 Configurable mobs from spawners picking up loot
 Async Pathfinding | ⚪
 Multithreaded Tracker | ⚪
