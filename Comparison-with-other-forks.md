@@ -1,4 +1,4 @@
-Below is a comparison with other forks. Gale aims to include all the good patches other forks have, with added configuration options if gameplay is affected. Unnecessary or risky patches will not be added.
+Below is a comparison with other forks. Gale aims to include good patches other forks have, with added configuration options if gameplay is affected. Unnecessary or risky patches will not be added.
 
 🟢 = Added<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;(or a feature in Gale already does the same)
