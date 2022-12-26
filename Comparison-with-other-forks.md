@@ -70,7 +70,7 @@ Use MCUtil.asyncExecutor for MAIN_WORKER_EXECUTOR in SystemUtils | 🟢
 Remove 'sync-chunk-writes' in server.properties || 🟡
 Remove Spigot tick limiter
 Configurable flight checks || 🔴
-Don't save Fireworks
+Don't save Fireworks | 🟢
 Do not drop items from Give command
 Do not process chat/commands before player has joined | 🟢
 Fix cow rotation when shearing mooshroom | 🟢
@@ -170,7 +170,7 @@ Smooth Teleports
 
 ## Airplane
 
-(as of <i>24/12/2022</i>)
+(as of <i>26/12/2022</i>)
 
 | Server |||
 |-|-|-|
@@ -220,7 +220,7 @@ Ignore lookups if closed
 
 ## Pufferfish
 
-(as of <i>22/12/2022</i>)
+(as of <i>26/12/2022</i>)
 
 | Server |||
 |-|-|-|
@@ -229,7 +229,7 @@ Pufferfish Utils || 🟡
 Pufferfish Config and Command | 🟢
 Add SIMD utilities | 🟢
 Add Sentry
-Add option to disable books
+Add option to disable books | 🟢
 Optimize entity coordinate key | 🟢
 Optimize suffocation | 🟢
 Optimize mob spawning | ⚪
@@ -267,7 +267,7 @@ Remove lambda from ticking guard | 🟢
 Reduce entity fluid lookups if no fluids | 🟢
 Throttle goal selector during inactive ticking | ⚪
 Entity TTL | ⚪
-Add option to disable out-of-order chat
+Add option to disable out-of-order chat | 🟢
 
 | API |||
 |-|-|-|
