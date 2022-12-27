@@ -185,3 +185,25 @@ You should make changes on a a new branch to make a pull request.\
 For example, for a pull request that removes Herobrine, do `git checkout -b fix/removed-herobrine`.\
 Then push it to your fork on GitHub (with `git push --set-upstream origin fix/removed-herobrine`).\
 Then on GitHub, open a pull request for Gale from that branch.
+
+## 5. When Gale updates
+
+When there have been updates to Gale, you can pull the updates into your forked version, to make changes on top of it.
+
+- Go to your own fork's repository page\
+  (usually something like `https://github.com/<username>/Gale`)
+
+- Click the **Sync fork** button
+  
+  TODO IMAGE
+
+- Click the **Update branch** button
+  
+  TODO IMAGE
+
+- On a command terminal in the `Gale` folder, check out the main branch\
+  (Currently the main branch is called `dev`, so you would do `git checkout dev`)
+
+- Do `git pull`
+
+- You can now rebase existing other branches on top of the the main branch, or create new branches to edit
