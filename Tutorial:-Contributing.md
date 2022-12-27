@@ -145,7 +145,7 @@ Maybe it immediately works on your machine. Maybe not. Follow these next steps j
   
   TODO IMAGE
 
-- Does it show a whole bunch of tasks, and are there little cyan squares on the `gale-api` and `gale-server` folders on the left? Cool! In that case you can skip to step **4** below.
+- Does it show a whole bunch of tasks, and are there little cyan squares on the `gale-api` and `gale-server` folders on the left? Cool! In that case you can skip to step **4. Make changes** below.
   
   TODO IMAGE
 
