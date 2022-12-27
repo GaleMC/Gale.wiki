@@ -2,7 +2,7 @@ This tutorial quickly shows you how to set up a fork of Gale so that you can mak
 
 <table><tr><td>
 <br>
-&nbsp;&nbsp;&nbsp;&nbsp;ℹ️&nbsp;&nbsp;&nbsp; This tutorial is written for <a href="https://github.com/GaleMC/Gale" target="_blank">Gale</a>,
+&nbsp;&nbsp;&nbsp;&nbsp;ℹ️&nbsp;&nbsp;&nbsp; This tutorial is written for <a href="https://github.com/GaleMC/Gale" target="_blank">Gale</a>,&nbsp;&nbsp;&nbsp;&nbsp;
 <br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; but you can follow the same steps on any other fork!&nbsp;&nbsp;&nbsp;&nbsp;
 <br>
@@ -22,8 +22,11 @@ This tutorial quickly shows you how to set up a fork of Gale so that you can mak
 
 &nbsp;&nbsp;&nbsp;&nbsp;✔&nbsp; You must have installed Java JDK 17 or higher
 
-&nbsp;&nbsp;&nbsp;&nbsp;✔&nbsp; You must have installed Git (or a Git client like GitHub Desktop, Sourcetree or IntelliJ IDEA)\
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;This tutorial will use Git on the command line (`git` command)
+&nbsp;&nbsp;&nbsp;&nbsp;✔&nbsp; You must have installed [IntelliJ IDEA](https://www.jetbrains.com/idea/)\
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;(Other IDEs are much harder to use for this project)
+
+<!--&nbsp;&nbsp;&nbsp;&nbsp;✔&nbsp; You must have installed Git (or a Git client like GitHub Desktop, Sourcetree or IntelliJ IDEA)\
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;This tutorial will use [IntelliJ IDEA](https://www.jetbrains.com/idea/)-->
 
 &nbsp;&nbsp;&nbsp;&nbsp;✔&nbsp; *(Windows only)* On Windows: you should install WSL:
 
