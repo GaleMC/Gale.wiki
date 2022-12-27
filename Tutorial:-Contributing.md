@@ -11,15 +11,29 @@ This tutorial quickly shows you how to set up a fork of Gale so that you can mak
 
 ## Requirements beforehand
 
-Before, you must know how to use Git. If you don't know about Git, check out a tutorial online (for example [this one](https://www.youtube.com/watch?v=tRZGeaHPoaw)).
-Specifically, you should know how to do an *interactive rebase* in Git (`git rebase -i`). Check out [this video](https://www.youtube.com/watch?v=zb5TXz2dHbU), for example.
+&nbsp;&nbsp;&nbsp;&nbsp;✔&nbsp; You need to know how to open a command terminal and run commands
 
-For one specific step in this tutorial, you will need 6+ GB of free RAM.
+&nbsp;&nbsp;&nbsp;&nbsp;✔&nbsp; You need to know how to use Git.\
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; If you don't know Git, check out a tutorial online (for example [this one](https://www.youtube.com/watch?v=tRZGeaHPoaw)).\
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Specifically, you should know how to do an *interactive rebase* in Git: `git rebase -i`\
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; (Check out [this video](https://www.youtube.com/watch?v=zb5TXz2dHbU), for example)
 
-You must have installed Java JDK 17 or higher.
+&nbsp;&nbsp;&nbsp;&nbsp;✔&nbsp; You will need 6+ GB of free RAM
 
-On Windows: you *should* install WSL: just open PowerShell and type `wsl --install`. Then, install Java JDK 17 *on WSL*. Do everything in this tutorial on WSL.\
-(It is *possible* without WSL, but 100 things can go wrong, so I don't recommend it.)
+&nbsp;&nbsp;&nbsp;&nbsp;✔&nbsp; You must have installed Java JDK 17 or higher
+
+&nbsp;&nbsp;&nbsp;&nbsp;✔&nbsp; You must have installed Git (or a Git client like GitHub Desktop, Sourcetree or IntelliJ IDEA)\
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;This tutorial will use Git on the command line (`git` command)
+
+&nbsp;&nbsp;&nbsp;&nbsp;✔&nbsp; *(Windows only)* On Windows: you should install WSL:
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;●&nbsp;&nbsp; Open PowerShell and type `wsl --install`\
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;●&nbsp;&nbsp; Open a wsl command line (type `wsl` into Start and press Enter)\
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;●&nbsp;&nbsp;Install Java JDK 17 on WSL by running this command in the WSL command window:\
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; `sudo apt-get update && sudo apt-get upgrade && sudo apt install openjdk-17-jdk openjdk-17-jre`\
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;●&nbsp;&nbsp; Do everything in this tutorial on WSL
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;(It is *possible* without WSL, but 100 things can go wrong, so I don't recommend it.)
 
 ## 1. Set up the project
 
