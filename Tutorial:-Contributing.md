@@ -5,6 +5,8 @@ This tutorial quickly shows you how to set up a fork of Gale so that you can mak
 Before, you must know how to use Git. If you don't know about Git, check out a tutorial online (for example [this one](https://www.youtube.com/watch?v=tRZGeaHPoaw)).
 Specifically, you should know how to do an *interactive rebase* in Git (`git rebase -i`). Check out [this video](https://www.youtube.com/watch?v=zb5TXz2dHbU), for example.
 
+For one specific step in this tutorial, you will need 6+ GB of free RAM.
+
 You must have installed Java JDK 17 or higher.
 
 On Windows: you *should* install WSL: just open PowerShell and type `wsl --install`. Then, install Java JDK 17 *on WSL*. Do everything in this tutorial on WSL.\
