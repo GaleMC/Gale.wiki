@@ -206,4 +206,5 @@ When there have been updates to Gale, you can pull the updates into your forked 
 
 - Do `git pull`
 
-- You can now rebase existing other branches on top of the the main branch, or create new branches to edit
+  The main branch is now up to date, so you can branch from there and make changes,\
+  or rebase existing branch on top of it.
