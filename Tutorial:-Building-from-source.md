@@ -38,9 +38,9 @@ First, you must clone the repository onto your own machine. There are two ways t
 
 <table><tr><td>
 <br>
-&nbsp;&nbsp;&nbsp;&nbsp;ℹ️&nbsp;&nbsp;&nbsp; <i>(Windows only)</i> Remember that in the next steps,you should use a WSL directory&nbsp;&nbsp;&nbsp;&nbsp;
+&nbsp;&nbsp;&nbsp;&nbsp;ℹ️&nbsp;&nbsp;&nbsp; <i>(Windows only)</i> Remember that in the next steps, you should use a WSL command window&nbsp;&nbsp;&nbsp;&nbsp;
 <br>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; like <code>\\wsl$\Ubuntu-20.04\home\martijn\minecraft_stuff\Gale</code>&nbsp;&nbsp;&nbsp;&nbsp;
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; and a WSL directory like <code>\\wsl$\Ubuntu-20.04\home\martijn\minecraft_stuff\Gale</code>&nbsp;&nbsp;&nbsp;&nbsp;
 <br>
 &nbsp;
 </td></tr></table>
