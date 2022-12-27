@@ -4,12 +4,9 @@ If you only want to build the Gale .jar file yourself, without a plan to add or 
 
 ## Preliminaries
 
-- You need to know how to open a command terminal and run commands.
-
-- You will need 6+ GB of free RAM.
-
-- You must have installed Java JDK 17 or higher.
-
+- You need to know how to open a command terminal and run commands
+- You will need 6+ GB of free RAM
+- You must have installed Java JDK 17 or higher
 - You must have installed Git (or a Git client like GitHub Desktop, Sourcetree or IntelliJ IDEA).\
   You don't need to know how to use Git.
 
