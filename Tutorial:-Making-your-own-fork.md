@@ -9,11 +9,17 @@ Specifically, you should know how to do an *interactive rebase* in Git (`git reb
 
 Setting up the project is not a one-click step, but it's pretty easy.
 
-1. Create a fork of the GitHub project
+### 1.1. Create a fork of the GitHub project
 
-![Click "Fork" on the right-top of the Gale project page](https://i.imgur.com/SzG6q3F.png)
-
+- Click "Fork" in the top-right corner of the Gale project page
+![Click "Fork" in the top-right corner of the Gale project page](https://i.imgur.com/SzG6q3F.png)
+    
+- Create a new fork" from the dropdown menu
 ![Click "Create a new fork" from the dropdown menu](https://i.imgur.com/aDIZB1v.png)
+
+- Enter a name and a description and click "Create fork"
+  In this example, we will make a fork called **Tornado**.
+![Enter a name and a description and click "Create fork"](https://i.imgur.com/stppEll.png)
 
 ## 2. How Paperweight works
 
