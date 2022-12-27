@@ -1,6 +1,6 @@
 This tutorial quickly shows you how to set up a fork of Gale so that you can make a pull request that modifies existing patches or adds new patches.
 
-## Requirements
+## Requirements beforehand
 
 Before, you must know how to use Git. If you don't know about Git, check out a tutorial online (for example [this one](https://www.youtube.com/watch?v=tRZGeaHPoaw)).
 Specifically, you should know how to do an *interactive rebase* in Git (`git rebase -i`). Check out [this video](https://www.youtube.com/watch?v=zb5TXz2dHbU), for example.
