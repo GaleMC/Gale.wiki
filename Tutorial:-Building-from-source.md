@@ -2,7 +2,7 @@ If you only want to build the server .jar file yourself, without a plan to add o
 
 <table><tr><td>
 <br>
-&nbsp;&nbsp;&nbsp;&nbsp;ℹ️&nbsp;&nbsp;&nbsp; This tutorial is written for <a href="https://github.com/GaleMC/Gale" target="_blank">Gale</a>,
+&nbsp;&nbsp;&nbsp;&nbsp;ℹ️&nbsp;&nbsp;&nbsp; This tutorial is written for <a href="https://github.com/GaleMC/Gale" target="_blank">Gale</a>,&nbsp;&nbsp;&nbsp;&nbsp;
 <br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; but you can follow the same steps on any other fork!&nbsp;&nbsp;&nbsp;&nbsp;
 <br>
@@ -35,6 +35,15 @@ If you only want to build the server .jar file yourself, without a plan to add o
 First, you must clone the repository onto your own machine. There are two ways to do this:
 - with the `git init` command, or
 - with a Git client (for example GitHub Desktop, Sourcetree or IntelliJ IDEA)
+
+<table><tr><td>
+<br>
+&nbsp;&nbsp;&nbsp;&nbsp;ℹ️&nbsp;&nbsp;&nbsp; <i>(Windows only)</i> Remember that in the next steps,you should use a WSL directory&nbsp;&nbsp;&nbsp;&nbsp;
+<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; like <code>\\wsl$\Ubuntu-20.04\home\martijn\minecraft_stuff\Gale</code>&nbsp;&nbsp;&nbsp;&nbsp;
+<br>
+&nbsp;
+</td></tr></table>
 
 ### With `git init`
 
