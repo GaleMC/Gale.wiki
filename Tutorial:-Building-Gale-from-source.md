@@ -60,7 +60,7 @@ First, you must clone the repository onto your own machine. There are two ways t
   (you can skip this to use the default location)
 - **Clone**
 
-## 2. Create the jar file
+## 2. Create the Paperclip jar file
 
 - In a command terminal, navigate to the `Gale` folder you just created\
   (if you type `ls` and you see a file called `.editorconfig` and a file called `gradlew`, you are in the right folder)
