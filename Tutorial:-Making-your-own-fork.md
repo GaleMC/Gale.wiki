@@ -48,9 +48,9 @@ Setting up the project is not a one-click step, but it's pretty easy.
   
   The Gale project will be cloned into the 'Gale' folder.
 
-## 2. How Paperweight works
+## 2. Learn how Paperweight works
 
-
+Next, check out <a href="" target="_blank">this page </a> to learn how 
 
 ## 3. How to use Paperweight most of the time
 
