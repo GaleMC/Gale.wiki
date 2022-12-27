@@ -35,7 +35,7 @@ This tutorial quickly shows you how to set up a fork of Gale so that you can mak
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;(It is *possible* without WSL, but 100 things can go wrong, so I don't recommend it)
 
-## 1. Set up the project
+## 1. Fork the project
 
 Setting up the project is not a one-click step, but it's pretty easy.
 
@@ -82,6 +82,6 @@ Setting up the project is not a one-click step, but it's pretty easy.
 
 Now, if you don't know how Paperweight works yet, read through <a href="" target="_blank">this simple explanation</a>. Then, continue with the next step.
 
-## 3. How to use Paperweight most of the time
+## 3. Get the code working
 
 ## 4. Brand your fork
