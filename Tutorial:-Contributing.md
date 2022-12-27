@@ -2,7 +2,7 @@ This tutorial quickly shows you how to set up a fork of Gale so that you can mak
 
 <table><tr><td>
 <br>
-&nbsp;&nbsp;&nbsp;&nbsp;ℹ️&nbsp;&nbsp;&nbsp; This tutorial is written for <a href="https://github.com/GaleMC/Gale">Gale</a>,
+&nbsp;&nbsp;&nbsp;&nbsp;ℹ️&nbsp;&nbsp;&nbsp; This tutorial is written for <a href="https://github.com/GaleMC/Gale" target="_blank">Gale</a>,
 <br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; but you can follow the same steps on any other fork!&nbsp;&nbsp;&nbsp;&nbsp;
 <br>
@@ -80,7 +80,7 @@ Setting up the project is not a one-click step, but it's pretty easy.
 
 ## 2. Learn how Paperweight works
 
-Next, check out <a href="" target="_blank">this page </a> to learn how 
+Now, if you don't know how Paperweight works yet, read through <a href="" target="_blank">this simple explanation</a>. Then, continue with the next step.
 
 ## 3. How to use Paperweight most of the time
 
