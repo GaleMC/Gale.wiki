@@ -97,6 +97,12 @@ Now, if you don't know how Paperweight works yet, read through <a href="" target
 
 ## 3. Get the full editable server code
 
+### 3.1. Apply the patches
+
+To apply the patches, you can use the command line, or you can use the *Gradle* functions in IntelliJ (by default, there is a vertical **Gradle** button on the right).\
+Normally, I use the command line, because we also need to do interactive rebases in Git anyway.\
+I will primarily use the command line below, except when setting up IntelliJ properly (because IntelliJ sometimes only understands Gradle projects when you build the project from within IntelliJ at least once).
+
 - In a command terminal, navigate to the `Gale` folder you just created\
   (if you type `ls` and you see a file called `.editorconfig` and a file called `gradlew`, you are in the right folder)
   
@@ -123,5 +129,12 @@ Now, if you don't know how Paperweight works yet, read through <a href="" target
   Every time Minecraft or Spigot is updated, the jars need to be decompiled one time.
   </blockquote>
   </td></tr></table>
+  
+  The code should now be ready to use in the `gale-server` and `gale-api` folders.
+
+### 3.1. Set up the IntelliJ project
+
+- We need to make sure the project is properly set up in IntelliJ.
+  Maybe it immediately works on your machine.
 
 ## 4. Brand your fork
