@@ -44,7 +44,7 @@ Setting up the project is not a one-click step, but it's pretty easy.
 
 ### 1.1. Create a fork of the GitHub project
 
-- Click **Fork** in the top-right corner of the Gale project page
+- Click **Fork** in the top-right corner of the [Gale project page](https://github.com/GaleMC/Gale)
   
   ![Click "Fork" in the top-right corner of the Gale project page](https://i.imgur.com/SzG6q3F.png)
 
@@ -67,7 +67,7 @@ Setting up the project is not a one-click step, but it's pretty easy.
   TODO IMAGE
 
 - Copy the URL shown\
-  (which will be something like `https://github.com/<username>/Gale`)
+  (which will be something like `https://github.com/<username>/Gale.git`)
   
   TODO IMAGE
 
@@ -177,7 +177,7 @@ If you don't see Gradle tasks, you are probably currently seeing a red error **G
 You now have all the Gale patches as commits in the `gale-api` and `gale-server` projects.\
 You can now edit and add patches by:
 
-1. Modifying or adding the commits in `git-api` and `git-server` (using Git interactive rebase)
+1. Modifying or adding the commits in `gale-api` and `gale-server` (using Git interactive rebase)
 2. Doing `./gradlew rebuildPatches` in the root folder
 3. Doing `git commit` in the root folder and describing what you changed
 
