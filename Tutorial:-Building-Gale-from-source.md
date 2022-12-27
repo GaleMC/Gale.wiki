@@ -1,3 +1,9 @@
+
+ℹ️ This tutorial is written for Gale, but you can follow the same steps on any other Paperweight-based fork!
+|-|
+
+---
+
 If you only want to build the Gale .jar file yourself, without a plan to add or change any patches, you can build Gale by following these steps.
 
 ## Preliminaries
