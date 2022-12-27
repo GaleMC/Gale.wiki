@@ -14,7 +14,7 @@ If you only want to build the Gale .jar file yourself, without a plan to add or 
 - You must have installed Git (or a Git client like GitHub Desktop or Sourcetree).\
   You don't need to know how to use Git.
 
-- On Windows: you *should* install WSL:
+- On Windows: you should install WSL:
     - Open PowerShell and type `wsl --install`
     - Install Java JDK 17 *on WSL*
     - Do everything in this tutorial on WSL
