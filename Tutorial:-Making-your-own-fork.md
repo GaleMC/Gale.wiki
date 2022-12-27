@@ -11,14 +11,17 @@ Setting up the project is not a one-click step, but it's pretty easy.
 
 ### 1.1. Create a fork of the GitHub project
 
-- **Fork** in the top-right corner of the Gale project page
-![Click "Fork" in the top-right corner of the Gale project page](https://i.imgur.com/SzG6q3F.png)
-    
-- **Create a new fork**
-![Click "Create a new fork" from the dropdown menu](https://i.imgur.com/aDIZB1v.png)
+- Click **Fork** in the top-right corner of the Gale project page
+  
+  ![Click "Fork" in the top-right corner of the Gale project page](https://i.imgur.com/SzG6q3F.png)
 
-- **Create fork**
-![Click "Create fork"](https://i.imgur.com/a4OL4f0.png)
+- Click **Create a new fork**
+  
+  ![Click "Create a new fork" from the dropdown menu](https://i.imgur.com/aDIZB1v.png)
+
+- Click **Create fork**
+  
+  ![Click "Create fork"](https://i.imgur.com/a4OL4f0.png)
 
 ## 2. How Paperweight works
 
