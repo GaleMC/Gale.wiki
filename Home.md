@@ -17,4 +17,4 @@ Pull requests are welcomed! Don't be afraid to submit a pull request that you ma
 
 ## Building from source
 
-If you only want to build the Gale .jar file yourself, without a plan to add or change any patches, check out the tutorial [here](https://github.com/GaleMC/Gale/wiki/Tutorial:-Building-Gale-from-source).
+If you only want to build the Gale .jar file yourself, without a plan to add or change any patches, check out the tutorial [here](https://github.com/GaleMC/Gale/wiki/Tutorial:-Building-from-source).
