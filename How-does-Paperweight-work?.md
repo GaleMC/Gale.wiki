@@ -17,10 +17,14 @@ Editing patches by hand is not really possible. Paperweight is a piece of softwa
 * Turn your patch files into commits, and after you have edited them, turn your commits into patch files again
 * Create a runnable server .jar file that you can give to other
 
+Especially that 2nd one is important, because we can use it to easily edit the Minecraft server source code and save our changes to patch files that we can share.
+
 ## Where is what?
 
 In a Paperweight project, you will notice there is a folder called `patches`, usually containing folders named `api` and `server`.\
-These patches are the modifications that the project makes to the upstream project.
+These patches are the modifications that the project makes to the upstream project.\
+In `api` are changes made to the Bukkit API.
+In `server` are changes made to the Minecraft server source.
 
 * Automatically download the upstream project\
   (for Paper, the upstream project is Spigot - for Gale, the upstream project is Paper),\
