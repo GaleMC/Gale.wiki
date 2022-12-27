@@ -1,5 +1,14 @@
 This tutorial quickly shows you how to set up a fork of Gale so that you can make a pull request that modifies existing patches or adds new patches.
 
+<table><tr><td>
+<br>
+&nbsp;&nbsp;&nbsp;&nbsp;ℹ️&nbsp;&nbsp;&nbsp; This tutorial is written for <a href="https://github.com/GaleMC/Gale">Gale</a>,
+<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; but you can follow the same steps on any other fork!&nbsp;&nbsp;&nbsp;&nbsp;
+<br>
+&nbsp;
+</td></tr></table>
+
 ## Requirements beforehand
 
 Before, you must know how to use Git. If you don't know about Git, check out a tutorial online (for example [this one](https://www.youtube.com/watch?v=tRZGeaHPoaw)).
