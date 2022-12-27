@@ -1,4 +1,4 @@
-ℹ️ This tutorial is written for Gale, but you can follow the same steps on any other Paperweight-based fork!
+ℹ️ This tutorial is written for [Gale](https://github.com/GaleMC/Gale), but you can follow the same steps on any other Paperweight-based fork!
 |-|
 
 <br/>
