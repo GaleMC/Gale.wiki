@@ -95,7 +95,7 @@ Setting up the project is not a one-click step, but it's pretty easy.
 
 Now, if you don't know how Paperweight works yet, read through <a href="" target="_blank">this simple explanation</a>. Then, continue with the next step.
 
-## 3. Get the full editable server code
+## 3. Get the full server source code ready to edit
 
 ### 3.1. Apply the patches
 
@@ -130,11 +130,58 @@ I will primarily use the command line below, except when setting up IntelliJ pro
   </blockquote>
   </td></tr></table>
   
-  The code should now be ready to use in the `gale-server` and `gale-api` folders.
+  The code should now be ready to use in the `gale-api` and `gale-server` folders.
 
 ### 3.1. Set up the IntelliJ project
 
-- We need to make sure the project is properly set up in IntelliJ.
-  Maybe it immediately works on your machine.
+We need to make sure the project is properly set up in IntelliJ.
+Maybe it immediately works on your machine. Maybe not. Follow these next steps just in case.
 
-## 4. Brand your fork
+- In IntelliJ, click the vertical **Gradle** button on the right side
+  
+  TODO IMAGE
+
+- Click the refresh icon in the top left corner of the Gradle view
+  
+  TODO IMAGE
+
+- Does it show a whole bunch of tasks, and are there little cyan squares on the `gale-api` and `gale-server` folders on the left? Cool! Skip to step **4** below.
+  
+  TODO IMAGE
+
+####  Set up Gradle and the JDK
+
+If you don't see Gradle tasks, you are probably currently seeing a red error **Gradle JVM option is incorrect**. In that case, follow the following steps.\
+(If you are seeing another error, ask for help.)
+
+- Click the underlined **Open Gradle Settings** below the error
+  
+  TODO IMAGE
+
+- In the bottom of window, set the *Gradle JVM* to the correct Java installation.
+  
+  TODO IMAGE
+
+  If you are on Windows and using WSL, you must select a Java installation on WSL.\
+  If you don't see the right Java installation, choose **Add JDK...**
+
+- Choose **OK** to save the settings.\
+  Gradle should immediately begin to run.\
+  If it doesn't start automatically, click the refresh icon in the top left corner of the Gradle view.
+
+  The project should now be set up correctly\
+  (visible by the little cyan squares on the `gale-api` and `gale-server` folders)
+
+## 4. Make changes
+
+You now have all the Gale patches as commits in the `gale-api` and `gale-server` projects.\
+You can now edit and add patches by:
+
+1. Modifying or adding the commits in `git-api` and `git-server` (using Git interactive rebase)
+2. Doing `./gradlew rebuildPatches` in the root folder
+3. Doing `git commit` in the root folder and describing what you changed
+
+You should make changes on a a new branch to make a pull request.\
+For example, for a pull request that removes Herobrine, do `git checkout -b fix/removed-herobrine`.\
+Then push it to your fork on GitHub (with `git push --set-upstream origin fix/removed-herobrine`).\
+Then on GitHub, open a pull request for Gale from that branch.
