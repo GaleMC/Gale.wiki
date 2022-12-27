@@ -71,20 +71,57 @@ Setting up the project is not a one-click step, but it's pretty easy.
   
   TODO IMAGE
 
-- Open a command terminal
+- Open IntelliJ IDEA
 
-- Go to the directory in which you would like to place the Gale directory.\
-  (A new directory called 'Gale' will be created: for example, if you go to `~/minecraft_stuff`, the Gale files will be placed in `~/minecraft_stuff/Gale`)
+- **File** > **New** > **Project from Version Control...**
 
-- Run the following command with the URL you copied earlier: `git clone <url>`\
-  (for example, I would do `git clone https://github.com/MartijnMuijsers/Gale.git`)
+- In the URL field, paste the URL you copied earlier\
+  (for example, I would paste `https://github.com/MartijnMuijsers/Gale.git`)
+
+- Choose the directory to place Gale in
   
-  The Gale project will be cloned into the 'Gale' folder.
+  <table><tr><td>
+  <br>
+  &nbsp;&nbsp;&nbsp;&nbsp;ℹ️&nbsp;&nbsp;&nbsp; <i>(Windows only)</i> Remember that you should use a WSL directory like&nbsp;&nbsp;&nbsp;&nbsp;
+  <br>
+  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; <code>\\wsl$\Ubuntu-20.04\home\martijn\minecraft_stuff\Gale</code>&nbsp;&nbsp;&nbsp;&nbsp;
+  <br>
+  &nbsp;
+  </td></tr></table>
+
+- **Clone**
 
 ## 2. Learn how Paperweight works
 
 Now, if you don't know how Paperweight works yet, read through <a href="" target="_blank">this simple explanation</a>. Then, continue with the next step.
 
-## 3. Get the code working
+## 3. Get the full editable server code
+
+- In a command terminal, navigate to the `Gale` folder you just created\
+  (if you type `ls` and you see a file called `.editorconfig` and a file called `gradlew`, you are in the right folder)
+  
+  <table><tr><td>
+  <br>
+  &nbsp;&nbsp;&nbsp;&nbsp;ℹ️&nbsp;&nbsp;&nbsp; <i>(Windows only)</i> Remember that you should use a WSL command window&nbsp;&nbsp;&nbsp;&nbsp;
+  <br>
+  &nbsp;
+  </td></tr></table>
+
+- Run the following command: `./gradlew applyPatches`
+  <table><tr><td>
+  <br>
+  &nbsp;&nbsp;&nbsp;&nbsp;⚠️&nbsp;&nbsp; This step needs a lot of memory!&nbsp;&nbsp;&nbsp;&nbsp;
+  <br><br>
+  <blockquote>
+  For some systems, you need at least 6+ GB of free RAM, but on other systems,<br>
+  you need at least 10+ GB of free RAM!
+  <br>
+  If you do not have enough memory, you will get a very vague  error saying the task failed, without an explanation.
+  <br><br>
+  This happens because decompiling the vanilla and Spigot jars takes a lot of memory.
+  <br>
+  Every time Minecraft or Spigot is updated, the jars need to be decompiled one time.
+  </blockquote>
+  </td></tr></table>
 
 ## 4. Brand your fork
