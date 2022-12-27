@@ -9,6 +9,30 @@ If you only want to build the server .jar file yourself, without a plan to add o
 &nbsp;
 </td></tr></table>
 
+<table><tr><td>
+<br>
+&nbsp;&nbsp;&nbsp;ℹ️&nbsp;&nbsp;&nbsp;
+<br>
+&nbsp;
+</td>
+<td>
+This tutorial is written for <a href="https://github.com/GaleMC/Gale">Gale</a>,
+<br>
+but you can follow the same steps on any other fork!
+</td></tr></table>
+
+<table><tr><td align="center">
+<br>
+&nbsp;&nbsp;&nbsp;ℹ️&nbsp;&nbsp;&nbsp;
+<br>
+&nbsp;
+</td>
+<td>
+&nbsp;&nbsp;&nbsp;This tutorial is written for <a href="https://github.com/GaleMC/Gale">Gale</a>,&nbsp;&nbsp;&nbsp;
+<br>
+&nbsp;&nbsp;&nbsp;but you can follow the same steps on any other fork!&nbsp;&nbsp;&nbsp;
+</td></tr></table>
+
 ## Requirements beforehand
 
 &nbsp;&nbsp;&nbsp;&nbsp;✔&nbsp; You need to know how to open a command terminal and run commands
