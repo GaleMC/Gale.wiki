@@ -74,7 +74,7 @@ First, you must clone the repository onto your own machine. There are two ways t
 
   <table><tr><td>
 <br>
-&nbsp;&nbsp;&nbsp;&nbsp;⚠️&nbsp;&nbsp; This step costs a lot of memory!&nbsp;&nbsp;&nbsp;&nbsp;
+&nbsp;&nbsp;&nbsp;&nbsp;⚠️&nbsp;&nbsp; This step needs a lot of memory!&nbsp;&nbsp;&nbsp;&nbsp;
 <br><br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; For some systems, you need at least 6+ GB of free RAM,&nbsp;&nbsp;&nbsp;&nbsp;
 <br>
