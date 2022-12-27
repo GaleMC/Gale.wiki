@@ -79,7 +79,7 @@ First, you must clone the repository onto your own machine. There are two ways t
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; For some systems, you need at least 6+ GB of free RAM,&nbsp;&nbsp;&nbsp;&nbsp;
 <br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; but on other systems, you need at least 10+ GB of free RAM!&nbsp;&nbsp;&nbsp;&nbsp;
-<br>
+<br><br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; If you do not have enough memory, you will get a very vague error&nbsp;&nbsp;&nbsp;&nbsp;
 <br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; saying the task failed, without an explanation.&nbsp;&nbsp;&nbsp;&nbsp;
