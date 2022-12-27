@@ -1,5 +1,14 @@
 This tutorial quickly shows you how to make your own server implementation, with Gale as upstream. That means you will get all the Gale features, and you can easily update to the newest (or a specific) version of Gale.
 
+<table><tr><td>
+<br>
+&nbsp;&nbsp;&nbsp;&nbsp;ℹ️&nbsp;&nbsp;&nbsp; This tutorial is written for <a href="https://github.com/GaleMC/Gale" target="_blank">Gale</a>,
+<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; but you can follow the same steps on any other fork!&nbsp;&nbsp;&nbsp;&nbsp;
+<br>
+&nbsp;
+</td></tr></table>
+
 ## Preliminaries
 
 Before, you must know how to use Git. If you don't know about Git, check out a tutorial online (for example [this one](https://www.youtube.com/watch?v=tRZGeaHPoaw)).
