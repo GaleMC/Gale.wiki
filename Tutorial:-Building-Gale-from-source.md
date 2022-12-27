@@ -4,18 +4,22 @@ If you only want to build the Gale .jar file yourself, without a plan to add or 
 
 ## Preliminaries
 
-- You need to know how to open a command terminal and run commands
-- You will need 6+ GB of free RAM
-- You must have installed Java JDK 17 or higher
-- You must have installed Git (or a Git client like GitHub Desktop, Sourcetree or IntelliJ IDEA).\
-  You don't need to know how to use Git.
+&nbsp;&nbsp;&nbsp;&nbsp;✔&nbsp; You need to know how to open a command terminal and run commands
 
-- *(Windows only)* On Windows: you should install WSL:
-    - Open PowerShell and type `wsl --install`
-    - Install Java JDK 17 *on WSL*
-    - Do everything in this tutorial on WSL
+&nbsp;&nbsp;&nbsp;&nbsp;✔&nbsp; You will need 6+ GB of free RAM
 
-  (You can also just do everything on Windows, without using WSL, but it will be much much slower!)
+&nbsp;&nbsp;&nbsp;&nbsp;✔&nbsp; You must have installed Java JDK 17 or higher
+
+&nbsp;&nbsp;&nbsp;&nbsp;✔&nbsp; You must have installed Git (or a Git client like GitHub Desktop, Sourcetree or IntelliJ IDEA).\
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;You don't need to know how to use Git.
+
+&nbsp;&nbsp;&nbsp;&nbsp;✔&nbsp; *(Windows only)* On Windows: you should install WSL:
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;●&nbsp;&nbsp; Open PowerShell and type `wsl --install`\
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;●&nbsp;&nbsp; Install Java JDK 17 *on WSL*\
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;●&nbsp;&nbsp; Do everything in this tutorial on WSL
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;(You can also just do everything on Windows, without using WSL, but it will be much much slower!)
 
 ## 1. Clone Gale to your machine
 
