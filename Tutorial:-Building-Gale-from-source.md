@@ -1,6 +1,6 @@
-<table><tr><td><br>&nbsp;&nbsp;&nbsp;&nbsp;ℹ️&nbsp;&nbsp; This tutorial is written for <a href="https://github.com/GaleMC/Gale">Gale</a>, but you can follow the same steps on any other fork!&nbsp;&nbsp;&nbsp;&nbsp;<br> &nbsp;</td></tr></table>
-
 If you only want to build the Gale .jar file yourself, without a plan to add or change any patches, you can build Gale by following these steps.
+
+<table><tr><td><br>&nbsp;&nbsp;&nbsp;&nbsp;ℹ️&nbsp;&nbsp; This tutorial is written for <a href="https://github.com/GaleMC/Gale">Gale</a>, but you can follow the same steps on any other fork!&nbsp;&nbsp;&nbsp;&nbsp;<br> &nbsp;</td></tr></table>
 
 ## Requirements beforehand
 
@@ -59,3 +59,12 @@ First, you must clone the repository onto your own machine. There are two ways t
 - *Optional*: choose the folder to place Gale in\
   (you can skip this to use the default location)
 - **Clone**
+
+## 2. Create the jar file
+
+- In a command terminal, navigate to the `Gale` folder you just created\
+  (if you type `ls` and you see a file called `.editorconfig` and a file called `gradlew`, you are in the right folder)
+
+- Run the following command: `./gradlew applyPatches`
+
+  <table><tr><td><br>&nbsp;&nbsp;&nbsp;&nbsp;⚠️&nbsp;&nbsp; This step costs a lot of memory! For some systems, you need at least 6+ GB of free RAM, but on other systems, you need at least 10+ GB of free RAM!&nbsp;&nbsp;&nbsp;&nbsp;<br> &nbsp;</td></tr></table>
