@@ -1,6 +1,6 @@
-If you only want to build the Gale .jar file yourself, without a plan to add or change any patches, you can build Gale by following these steps.
-
 <table><tr><td><br>&nbsp;&nbsp;&nbsp;&nbsp;ℹ️&nbsp;&nbsp; This tutorial is written for <a href="https://github.com/GaleMC/Gale">Gale</a>, but you can follow the same steps on any other fork!&nbsp;&nbsp;&nbsp;&nbsp;<br> &nbsp;</td></tr></table>
+
+If you only want to build the Gale .jar file yourself, without a plan to add or change any patches, you can build Gale by following these steps.
 
 ## Requirements beforehand
 
