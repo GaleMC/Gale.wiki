@@ -45,8 +45,12 @@ Setting up the project is not a one-click step, but it's pretty easy.
 
 - Run the following command with the URL you copied earlier: `git clone <url>`\
   (for example, I would do `git clone https://github.com/MartijnMuijsers/Gale.git`)
+  
+  The Gale project will be cloned into the 'Gale' folder.
 
 ## 2. How Paperweight works
+
+
 
 ## 3. How to use Paperweight most of the time
 
