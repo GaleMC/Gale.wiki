@@ -70,7 +70,7 @@ First, you must clone the repository onto your own machine. There are two ways t
 - In a command terminal, navigate to the `Gale` folder you just created\
   (if you type `ls` and you see a file called `.editorconfig` and a file called `gradlew`, you are in the right folder)
 
-- Run the following command: `./gradlew applyPatches`\
+- Run the following command: `./gradlew applyPatches`
   <table><tr><td>
   <br>
   &nbsp;&nbsp;&nbsp;&nbsp;⚠️&nbsp;&nbsp; This step needs a lot of memory!&nbsp;&nbsp;&nbsp;&nbsp;
