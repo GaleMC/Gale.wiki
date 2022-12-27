@@ -22,6 +22,29 @@ Setting up the project is not a one-click step, but it's pretty easy.
 - Click **Create fork**
   
   ![Click "Create fork"](https://i.imgur.com/a4OL4f0.png)
+  
+  You will now be on the repository page for your own fork of Gale,\
+  (for example: on `https://github.com/<username>/Gale`)
+
+### 1.2. Clone the repository to your machine
+
+- 
+  On your own fork's page, click the green **Code** button
+  
+  TODO IMAGE
+
+- Copy the URL shown\
+  (which will be something like `https://github.com/<username>/Gale`)
+  
+  TODO IMAGE
+
+- Open a command terminal
+
+- Go to the directory in which you would like to place the Gale directory.\
+  (A new directory called 'Gale' will be created: for example, if you go to `~/minecraft_stuff`, the Gale files will be placed in `~/minecraft_stuff/Gale`)
+
+- Run the following command with the URL you copied earlier: `git clone <url>`\
+  (for example, I would do `git clone https://github.com/MartijnMuijsers/Gale.git`)
 
 ## 2. How Paperweight works
 
