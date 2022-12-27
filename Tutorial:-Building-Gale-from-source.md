@@ -70,22 +70,22 @@ First, you must clone the repository onto your own machine. There are two ways t
 - In a command terminal, navigate to the `Gale` folder you just created\
   (if you type `ls` and you see a file called `.editorconfig` and a file called `gradlew`, you are in the right folder)
 
-- Run the following command: `./gradlew applyPatches`
-
+- Run the following command: `./gradlew applyPatches`\
   <table><tr><td>
-<br>
-&nbsp;&nbsp;&nbsp;&nbsp;⚠️&nbsp;&nbsp; This step needs a lot of memory!&nbsp;&nbsp;&nbsp;&nbsp;
-<br><br>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; For some systems, you need at least 6+ GB of free RAM,&nbsp;&nbsp;&nbsp;&nbsp;
-<br>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; but on other systems, you need at least 10+ GB of free RAM!&nbsp;&nbsp;&nbsp;&nbsp;
-<br><br>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; If you do not have enough memory, you will get a very vague error&nbsp;&nbsp;&nbsp;&nbsp;
-<br>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; saying the task failed, without an explanation.&nbsp;&nbsp;&nbsp;&nbsp;
-<br>
-&nbsp;
-</td></tr></table>
+  <br>
+  &nbsp;&nbsp;&nbsp;&nbsp;⚠️&nbsp;&nbsp; This step needs a lot of memory!&nbsp;&nbsp;&nbsp;&nbsp;
+  <br><br>
+  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; For some systems, you need at least 6+ GB of free RAM,&nbsp;&nbsp;&nbsp;&nbsp;
+  <br>
+  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; but on other systems, you need at least 10+ GB of free RAM!&nbsp;&nbsp;&nbsp;&nbsp;
+  <br><br>
+  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; If you do not have enough memory, you will get a very vague 
+  error&nbsp;&nbsp;&nbsp;&nbsp;
+  <br>
+  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; saying the task failed, without an explanation.&nbsp;&nbsp;&nbsp;&nbsp;
+  <br>
+  &nbsp;
+  </td></tr></table>
 
 - Run the following command: `./gradlew createReobfPaperclipJar`
 
