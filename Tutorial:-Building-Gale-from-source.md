@@ -2,7 +2,7 @@ If you only want to build the Gale .jar file yourself, without a plan to add or 
 
 <table><tr><td>ℹ️ This tutorial is written for <a href="https://github.com/GaleMC/Gale">Gale</a>, but you can follow the same steps on any other fork!</td></tr></table>
 
-## Preliminaries
+## Requirements
 
 &nbsp;&nbsp;&nbsp;&nbsp;✔&nbsp; You need to know how to open a command terminal and run commands
 
