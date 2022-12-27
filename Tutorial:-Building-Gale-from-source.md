@@ -67,4 +67,4 @@ First, you must clone the repository onto your own machine. There are two ways t
 
 - Run the following command: `./gradlew applyPatches`
 
-  <table><tr><td><br>&nbsp;&nbsp;&nbsp;&nbsp;⚠️&nbsp;&nbsp; This step costs a lot of memory! For some systems, you need at least 6+ GB of free RAM, but on other systems, you need at least 10+ GB of free RAM!&nbsp;&nbsp;&nbsp;&nbsp;<br> &nbsp;</td></tr></table>
+  <table><tr><td><br>&nbsp;&nbsp;&nbsp;&nbsp;⚠️&nbsp;&nbsp; This step costs a lot of memory!<br>For some systems, you need at least 6+ GB of free RAM, but on other systems, you need at least 10+ GB of free RAM!<br>If you do not have enough memory, you will get a very vague error saying the task failed, without an explanation.&nbsp;&nbsp;&nbsp;&nbsp;<br> &nbsp;</td></tr></table>
