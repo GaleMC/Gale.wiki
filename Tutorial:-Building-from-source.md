@@ -1,4 +1,4 @@
-If you only want to build the Gale .jar file yourself, without a plan to add or change any patches, you can build Gale by following these steps.
+If you only want to build the server .jar file yourself, without a plan to add or change any patches, you can follow these steps.
 
 <table><tr><td>
 <br>
