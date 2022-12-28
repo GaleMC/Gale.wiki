@@ -100,3 +100,5 @@ First, you must clone the repository onto your own machine. There are two ways t
   For 1.19.3, it is called `gale-paperclip-1.19.3-R0.1-SNAPSHOT-reobf.jar`
 
 - You can place the .jar file in the place of the normal vanilla or Paper jar, and run it!
+
+<sub>© Gale 2022</sub>
