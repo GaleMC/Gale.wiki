@@ -200,11 +200,11 @@ When there have been updates to Gale, you can pull the updates into your forked 
 
 - Click the **Sync fork** button
   
-  TODO IMAGE
+  ![Click the "Sync fork" button](https://i.imgur.com/FTPUo06.png)
 
 - Click the **Update branch** button
   
-  TODO IMAGE
+  ![Click the "Update branch" button](https://i.imgur.com/d0dmjRg.png)
 
 - On a command terminal in the `Gale` folder, check out the main branch\
   (Currently the main branch is called `dev`, so you would do `git checkout dev`)
