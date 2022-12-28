@@ -208,3 +208,5 @@ When there have been updates to Gale, you can pull the updates into your forked 
 
   The main branch is now up to date, so you can branch from there and make changes,\
   or rebase existing branch on top of it.
+
+<sub>© Gale 2022</sub>
