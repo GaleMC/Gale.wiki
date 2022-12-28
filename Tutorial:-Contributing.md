@@ -64,12 +64,12 @@ Setting up the project is not a one-click step, but it's pretty easy.
 - 
   On your own fork's page, click the green **Code** button
   
-  TODO IMAGE
+  ![Click the green "Code" button](https://i.imgur.com/uf8xG69.png)
 
 - Copy the URL shown\
   (which will be something like `https://github.com/<username>/Gale.git`)
   
-  TODO IMAGE
+  ![Copy the URL shown](https://i.imgur.com/oTfqKPe.png)
 
 - Open IntelliJ IDEA
 
@@ -139,28 +139,33 @@ Maybe it immediately works on your machine. Maybe not. Follow these next steps j
 
 - In IntelliJ, click the vertical **Gradle** button on the right side
   
-  TODO IMAGE
+  ![Click the vertical "Gradle" button on the right side](https://i.imgur.com/IyHHLBf.png)
 
 - Click the refresh icon in the top left corner of the Gradle view
   
-  TODO IMAGE
+  ![Click the refresh icon in the top left corner of the Gradle view](https://i.imgur.com/GI32MGB.png)
 
-- Does it show a whole bunch of tasks, and are there little cyan squares on the `gale-api` and `gale-server` folders on the left? Cool! In that case you can skip to step **4. Make changes** below.
+- Does it show a whole bunch of tasks in the Gradle view, and are there little cyan squares on the `gale-api` and `gale-server` folders on the left?
   
-  TODO IMAGE
+  ![Example of a correctly set up project in IntelliJ, with the little cyan squares](https://i.imgur.com/1Va2N38.png)
+  
+  If yes, you can skip to step **4. Make changes** below.\
+  If no, continue with **Set up Gradle and the JDK**.
 
 ####  Set up Gradle and the JDK
 
-If you don't see Gradle tasks, you are probably currently seeing a red error **Gradle JVM option is incorrect**. In that case, follow the following steps.\
+If you don't see Gradle tasks, you are probably currently seeing a red error **Gradle JVM option is incorrect**.
+
+In that case, follow the below steps.\
 (If you are seeing another error, ask for help.)
 
 - Click the underlined **Open Gradle Settings** below the error
   
-  TODO IMAGE
+  ![Click the underlined "Open Gradle Settings" below the error](https://i.imgur.com/bFVicNX.png)
 
 - In the bottom of window, set the *Gradle JVM* to the correct Java installation.
   
-  TODO IMAGE
+  ![In the bottom of window, set the "Gradle JVM" to the correct Java installation](https://i.imgur.com/mz844Hj.png)
 
   If you are on Windows and using WSL, you must select a Java installation on WSL.\
   If you don't see the right Java installation, choose **Add JDK...**
