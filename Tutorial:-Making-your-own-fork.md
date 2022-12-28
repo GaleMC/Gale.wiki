@@ -1,3 +1,12 @@
+<table align="center"><tr><td>
+<br>
+&nbsp;&nbsp;&nbsp;&nbsp;🏗️&nbsp;&nbsp;&nbsp; This wiki article is a <b>stub</b>,&nbsp;&nbsp;&nbsp;&nbsp;
+<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; it is not finished yet&nbsp;&nbsp;&nbsp;&nbsp;
+<br>
+&nbsp;
+</td></tr></table>
+
 This tutorial quickly shows you how to make your own server implementation, with Gale as upstream. That means you will get all the Gale features, and you can easily update to the newest (or a specific) version of Gale.
 
 <table><tr><td>
