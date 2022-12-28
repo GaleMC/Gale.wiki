@@ -1,6 +1,6 @@
 <table align="center"><tr><td>
 <br>
-&nbsp;&nbsp;&nbsp;&nbsp;🏗️&nbsp;&nbsp;&nbsp; This wiki article is a <b>stub</b>,&nbsp;&nbsp;&nbsp;&nbsp;
+&nbsp;&nbsp;&nbsp;&nbsp;🏗️&nbsp;&nbsp;&nbsp; This wiki page is a <b>stub</b>,&nbsp;&nbsp;&nbsp;&nbsp;
 <br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; it is not finished yet&nbsp;&nbsp;&nbsp;&nbsp;
 <br>
