@@ -117,7 +117,7 @@ Dont eat blocks in non ticking chunks | 🟢
 Fast speed check | 🟢
 lithium: cache iterate outwards
 lithium: ai.raid | 🟢
-lithium: block.moving_block_shapes | 🟢
+lithium: block.moving_block_shapes
 lithium: shapes.blockstate_cache | 🟢
 lithium: gen | 🟢
 PaperPR Add more collision code skipping logic | 🟢
