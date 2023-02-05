@@ -220,12 +220,12 @@ Ignore lookups if closed
 
 ## Pufferfish
 
-(as of <i>26/12/2022</i>)
+(as of <i>05/02/2023</i>)
 
 | Server |||
 |-|-|-|
 Pufferfish branding | 🟢
-Pufferfish Utils || 🟡
+Pufferfish Utils | 🟢
 Pufferfish Config and Command | 🟢
 Add SIMD utilities | 🟢
 Add Sentry
