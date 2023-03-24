@@ -207,7 +207,7 @@ When there have been updates to Gale, you can pull the updates into your forked 
   ![Click the "Update branch" button](https://i.imgur.com/d0dmjRg.png)
 
 - On a command terminal in the `Gale` folder, check out the main branch\
-  (Currently the main branch is called `ver/1.19.3`, so you would do `git checkout ver/1.19.3`)
+  (Currently the main branch is called `ver/1.19.4`, so you would do `git checkout ver/1.19.4`)
 
 - Do `git pull`
 
