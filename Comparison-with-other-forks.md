@@ -216,7 +216,7 @@ Sentry Logging Support
 
 | API |||
 |-|-|-|
-Expose findClass for profiler | ⚪
+Expose findClass for profiler
 Ignore lookups if closed | ⚪
 
 ## Pufferfish
@@ -269,13 +269,13 @@ Reduce entity fluid lookups if no fluids | 🟢
 Throttle goal selector during inactive ticking | ⚪
 Entity TTL | ⚪
 Add option to disable out-of-order chat | 🟢
-Option to disable end crystal dragon respawning | ⚪
+Option to disable end crystal dragon respawning | 🟢
 Add option to suppress null ID disconnections | 🟢
 
 | API |||
 |-|-|-|
 Add Sentry
-Expose findClass for profiler | ⚪
+Expose findClass for profiler
 Ignore lookups if closed | ⚪
 Add SIMD utilities | 🟡
 Optimize map rendering | 🟡
