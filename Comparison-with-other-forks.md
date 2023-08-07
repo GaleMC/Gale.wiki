@@ -278,7 +278,7 @@ Add Sentry
 Expose findClass for profiler
 Ignore lookups if closed | ⚪
 Add SIMD utilities | 🟡
-Optimize map rendering | 🟡
+Optimize map rendering | 🟠
 
 ## Petal
 
