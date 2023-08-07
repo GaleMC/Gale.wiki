@@ -15,7 +15,7 @@ Below is a comparison with other forks. Gale aims to include good patches other 
 
 ## Patina
 
-(as of <i>22/12/2022</i>)
+(as of <i>07/08/2023</i>)
 
 | Server |||
 |-|-|-|
@@ -25,36 +25,37 @@ EmpireCraft Server Changes commit e15007e4385c5852bfe25e4b17ce5db29638a9be | Par
 Build changes | 🟢
 (Akarin) Swaps the predicate order of collision | 🟢
 add Purpur to timings report | 🟢
-hardcode 1.19.3-R0.1-SNAPSHOT || 🟡
+hardcode 1.19.4-R0.1-SNAPSHOT | 🟡
 remove TickTask | 🟢
-Remove VersionFetcher || 🟠
+Remove VersionFetcher | 🟠
 don't create new random instance | 🟢
-completely remove bootstrapExecutor | 🟢
-relocate || 🟠
+relocate | 🟠
+fix decompile error | 🟡
+skip event if no listeners | 🟡
 
 | API |||
 |-|-|-|
 pufferfish API Changes commit 9771bd7e692b5f4133e5846123c2f3a9c315e75f | [Partial](#pufferfish)
 jettpack API Changes commit 6fd037c4507363ea0c35b4cb9727a1b2c33242b9 | 🟢
-purpur API Changes commit 513f3bbedf663b46c1fc76cef469e804c4afc073 || 🟡
-Purpur dependencies || 🟡
+purpur API Changes commit 513f3bbedf663b46c1fc76cef469e804c4afc073 | 🟡
+Purpur dependencies | 🟡
 Suspected plugins report
-Remove VersionFetcher || 🟠
-disable AnnotationTest || 🟡
+Remove VersionFetcher | 🟠
+disable AnnotationTest | 🟡
 
 ## Mirai
 
-(as of <i>05/02/2023</i>)
+(as of <i>07/08/2023</i>)
 
 | Server |||
 |-|-|-|
 Mirai Branding Changes | 🟢
 Mirai Configuration | 🟢
-Time Utilities || 🟡
+Time Utilities | 🟡
 Reduce constants allocations | 🟢
 lithium: fast util
 lithium: HashedReferenceList
-lithium: CompactSineLUT || 🟠
+lithium: CompactSineLUT | 🟠
 lithium: fast retrieval
 Add last tick time API | 🟢
 Add config for logging login location | 🟢
@@ -62,14 +63,14 @@ Global Eula file | 🟢
 Stop wasting resources on JsonList#get
 Configurable max bees in hive
 Remove TickTask | 🟢
-Make a field final || 🟡
+Make a field final | 🟡
 Don't create new random instance | 🟢
 Completely remove bootstrapExecutor | 🟢
 Use LinkedBlockingDeque in IAsyncTaskHandler
 Use MCUtil.asyncExecutor for MAIN_WORKER_EXECUTOR in SystemUtils | 🟢
-Remove 'sync-chunk-writes' in server.properties || 🟡
+Remove 'sync-chunk-writes' in server.properties | 🟡
 Remove Spigot tick limiter
-Configurable flight checks || 🔴
+Configurable flight checks | 🔴
 Don't save Fireworks | 🟢
 Do not drop items from Give command
 Do not process chat/commands before player has joined | 🟢
@@ -82,7 +83,7 @@ MC-147659 - Fix non black cats spawning in swamp huts | 🟢
 Fix rotating UP/DOWN CW and CCW
 Fix 'outdated server' showing in ping before server fully boots | 🟢
 Dont send useless entity packets
-Skip events if there's no listeners | 🟢
+Skip events if there's no listeners | 🟡
 Alternative Keepalive Handling | 🟢
 Logger settings (suppressing pointless logs) | 🟢
 Add 5 second tps average in /tps | 🟢
@@ -96,7 +97,7 @@ lithium: cached hashcode | 🟢
 PaperPR Fix CME in CraftPersistentDataTypeRegistry
 lithium: store gamerules in fastutil hashmap | 🟢
 carpetfixes: BiomeAccess prediction
-Configurable enchantment table book animation tick || 🟡
+Configurable enchantment table book animation tick | 🟡
 Skip cloning loot parameters | 🟢
 lithium: precompute shape arrays | 🟢
 Fix MC-121706 | 🟢
@@ -159,18 +160,18 @@ Multithreaded Tracker | ⚪
 | API |||
 |-|-|-|
 Mirai Configuration | 🟢
-Disable reload command || 🟠
+Disable reload command | 🟠
 Add last tick time API | 🟢
 Optimize Spigot event bus | ⚪
-Skip event if no listeners | 🟢
-disable AnnotationTest || 🟡
+Skip event if no listeners | 🟡
+disable AnnotationTest | 🟡
 Lobotomize stuck villagers
 Set multiple Team settings at once
 Smooth Teleports
 
 ## Airplane
 
-(as of <i>26/12/2022</i>)
+(as of <i>07/08/2023</i>)
 
 | Server |||
 |-|-|-|
@@ -215,19 +216,19 @@ Sentry Logging Support
 
 | API |||
 |-|-|-|
-Expose findClass for profiler
-Ignore lookups if closed
+Expose findClass for profiler | ⚪
+Ignore lookups if closed | ⚪
 
 ## Pufferfish
 
-(as of <i>05/02/2023</i>)
+(as of <i>07/08/2023</i>)
 
 | Server |||
 |-|-|-|
 Pufferfish branding | 🟢
 Pufferfish Utils | 🟢
 Pufferfish Config and Command | 🟢
-Add SIMD utilities | 🟢
+Add SIMD utilities | 🟡
 Add Sentry
 Add option to disable books | 🟢
 Optimize entity coordinate key | 🟢
@@ -268,18 +269,20 @@ Reduce entity fluid lookups if no fluids | 🟢
 Throttle goal selector during inactive ticking | ⚪
 Entity TTL | ⚪
 Add option to disable out-of-order chat | 🟢
+Option to disable end crystal dragon respawning | ⚪
+Add option to suppress null ID disconnections | 🟢
 
 | API |||
 |-|-|-|
 Add Sentry
-Expose findClass for profiler
-Ignore lookups if closed
-Add SIMD utilities | 🟢
-Optimize map rendering | 🟢
+Expose findClass for profiler | ⚪
+Ignore lookups if closed | ⚪
+Add SIMD utilities | 🟡
+Optimize map rendering | 🟡
 
 ## Petal
 
-(as of <i>22/12/2022</i>)
+(as of <i>07/08/2023</i>)
 
 | Server |||
 |-|-|-|
