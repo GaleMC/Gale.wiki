@@ -13,36 +13,6 @@ Below is a comparison with other forks. Gale aims to include good patches other 
 <br>
 🔴 = Bad idea: patch is problematic
 
-## Patina
-
-(as of <i>07/08/2023</i>)
-
-| Server |||
-|-|-|-|
-pufferfish Server Changes commit 5e6e1adeaeea640f097b826ca092130991e52d47 | [Partial](#pufferfish)
-purpur Server Changes commit 513f3bbedf663b46c1fc76cef469e804c4afc073 | Partial
-EmpireCraft Server Changes commit e15007e4385c5852bfe25e4b17ce5db29638a9be | Partial
-Build changes | 🟢
-(Akarin) Swaps the predicate order of collision | 🟢
-add Purpur to timings report | 🟢
-hardcode 1.19.4-R0.1-SNAPSHOT | 🟡
-remove TickTask | 🟢
-Remove VersionFetcher | 🟠
-don't create new random instance | 🟢
-relocate | 🟠
-fix decompile error | 🟡
-skip event if no listeners | 🟡
-
-| API |||
-|-|-|-|
-pufferfish API Changes commit 9771bd7e692b5f4133e5846123c2f3a9c315e75f | [Partial](#pufferfish)
-jettpack API Changes commit 6fd037c4507363ea0c35b4cb9727a1b2c33242b9 | 🟢
-purpur API Changes commit 513f3bbedf663b46c1fc76cef469e804c4afc073 | 🟡
-Purpur dependencies | 🟡
-Suspected plugins report
-Remove VersionFetcher | 🟠
-disable AnnotationTest | 🟡
-
 ## Mirai
 
 (as of <i>07/08/2023</i>)
@@ -218,6 +188,36 @@ Sentry Logging Support
 |-|-|-|
 Expose findClass for profiler
 Ignore lookups if closed | ⚪
+
+## Patina
+
+(as of <i>07/08/2023</i>)
+
+| Server |||
+|-|-|-|
+pufferfish Server Changes commit 5e6e1adeaeea640f097b826ca092130991e52d47 | [Partial](#pufferfish)
+purpur Server Changes commit 513f3bbedf663b46c1fc76cef469e804c4afc073 | Partial
+EmpireCraft Server Changes commit e15007e4385c5852bfe25e4b17ce5db29638a9be | Partial
+Build changes | 🟢
+(Akarin) Swaps the predicate order of collision | 🟢
+add Purpur to timings report | 🟢
+hardcode 1.19.4-R0.1-SNAPSHOT | 🟡
+remove TickTask | 🟢
+Remove VersionFetcher | 🟠
+don't create new random instance | 🟢
+relocate | 🟠
+fix decompile error | 🟡
+skip event if no listeners | 🟡
+
+| API |||
+|-|-|-|
+pufferfish API Changes commit 9771bd7e692b5f4133e5846123c2f3a9c315e75f | [Partial](#pufferfish)
+jettpack API Changes commit 6fd037c4507363ea0c35b4cb9727a1b2c33242b9 | 🟢
+purpur API Changes commit 513f3bbedf663b46c1fc76cef469e804c4afc073 | 🟡
+Purpur dependencies | 🟡
+Suspected plugins report
+Remove VersionFetcher | 🟠
+disable AnnotationTest | 🟡
 
 ## Pufferfish
 
