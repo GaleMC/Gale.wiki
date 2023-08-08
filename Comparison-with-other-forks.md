@@ -82,7 +82,7 @@ Fix vanilla command permission handler
 MC-147659 - Fix non black cats spawning in swamp huts | 🟢
 Fix rotating UP/DOWN CW and CCW
 Fix 'outdated server' showing in ping before server fully boots | 🟢
-Dont send useless entity packets
+Dont send useless entity packets | 🟡
 Skip events if there's no listeners | 🟡
 Alternative Keepalive Handling | 🟢
 Logger settings (suppressing pointless logs) | 🟢
