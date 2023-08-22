@@ -59,12 +59,12 @@ Logger settings (suppressing pointless logs) | 🟢
 Add 5 second tps average in /tps | 🟢
 Fix stuck in portals
 Entities can use portals configuration
-PaperPR Use DataConverter for itemstack/entity deserialization
+PaperPR Use DataConverter for itemstack/entity deserialization | 🟢
 lithium: replace AI goal set with optimized collection | 🟢
 vmp: skip entity move if movement is zero | 🟢
 Don't send fire packets if player has Fire Resistance | 🟢
 lithium: cached hashcode | 🟢
-PaperPR Fix CME in CraftPersistentDataTypeRegistry
+PaperPR Fix CME in CraftPersistentDataTypeRegistry | 🟢
 lithium: store gamerules in fastutil hashmap | 🟢
 carpetfixes: BiomeAccess prediction
 Configurable enchantment table book animation tick | 🟡
@@ -113,7 +113,7 @@ PaperPR Optimize VarInts | 🟢
 reduce work done by game event system | ⚪
 reduce sensor work | ⚪
 Configurable chat message signatures
-PaperPR Fix exact choice recipe book clicks
+PaperPR Fix exact choice recipe book clicks | 🟢
 Fix MC-238526 | 🟢
 Lobotomize stuck villagers
 Fix legacy colors in console | 🟢
