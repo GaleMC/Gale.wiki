@@ -15,7 +15,7 @@ Below is a comparison with other forks. Gale aims to include good patches other 
 
 ## Mirai
 
-(as of <i>07/08/2023</i>)
+(as of <i>22/08/2023</i>)
 
 | Server |||
 |-|-|-|
