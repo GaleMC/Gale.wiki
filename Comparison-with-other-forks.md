@@ -109,7 +109,7 @@ Cache block break animation packet | 🟢
 Use more fastutil data structures | 🟢
 Optimize `Math.round` and `Math.hypot` functions
 Faster Sheep.getOffspringColor | 🟢
-PaperPR Optimize VarInts
+PaperPR Optimize VarInts | 🟢
 reduce work done by game event system | ⚪
 reduce sensor work | ⚪
 Configurable chat message signatures
