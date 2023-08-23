@@ -15,7 +15,7 @@ Below is a comparison with other forks. Gale aims to include good patches other 
 
 ## Mirai
 
-(as of <i>07/08/2023</i>)
+(as of <i>22/08/2023</i>)
 
 | Server |||
 |-|-|-|
@@ -35,7 +35,7 @@ Configurable max bees in hive
 Remove TickTask | 🟢
 Make a field final | 🟡
 Don't create new random instance | 🟢
-Completely remove bootstrapExecutor | 🟢
+Completely remove bootstrapExecutor | ⚪
 Use LinkedBlockingDeque in IAsyncTaskHandler
 Use MCUtil.asyncExecutor for MAIN_WORKER_EXECUTOR in SystemUtils | 🟢
 Remove 'sync-chunk-writes' in server.properties | 🟡
@@ -53,18 +53,18 @@ MC-147659 - Fix non black cats spawning in swamp huts | 🟢
 Fix rotating UP/DOWN CW and CCW
 Fix 'outdated server' showing in ping before server fully boots | 🟢
 Dont send useless entity packets | 🟡
-Skip events if there's no listeners | 🟡
+Skip events if there's no listeners | 🟢
 Alternative Keepalive Handling | 🟢
 Logger settings (suppressing pointless logs) | 🟢
 Add 5 second tps average in /tps | 🟢
 Fix stuck in portals
 Entities can use portals configuration
-PaperPR Use DataConverter for itemstack/entity deserialization
+PaperPR Use DataConverter for itemstack/entity deserialization | 🟢
 lithium: replace AI goal set with optimized collection | 🟢
 vmp: skip entity move if movement is zero | 🟢
 Don't send fire packets if player has Fire Resistance | 🟢
 lithium: cached hashcode | 🟢
-PaperPR Fix CME in CraftPersistentDataTypeRegistry
+PaperPR Fix CME in CraftPersistentDataTypeRegistry | 🟢
 lithium: store gamerules in fastutil hashmap | 🟢
 carpetfixes: BiomeAccess prediction
 Configurable enchantment table book animation tick | 🟡
@@ -109,11 +109,11 @@ Cache block break animation packet | 🟢
 Use more fastutil data structures | 🟢
 Optimize `Math.round` and `Math.hypot` functions
 Faster Sheep.getOffspringColor | 🟢
-PaperPR Optimize VarInts
+PaperPR Optimize VarInts | 🟢
 reduce work done by game event system | ⚪
 reduce sensor work | ⚪
 Configurable chat message signatures
-PaperPR Fix exact choice recipe book clicks
+PaperPR Fix exact choice recipe book clicks | 🟢
 Fix MC-238526 | 🟢
 Lobotomize stuck villagers
 Fix legacy colors in console | 🟢
@@ -133,7 +133,7 @@ Mirai Configuration | 🟢
 Disable reload command | 🟠
 Add last tick time API | 🟢
 Optimize Spigot event bus | ⚪
-Skip event if no listeners | 🟡
+Skip event if no listeners | 🟢
 disable AnnotationTest | 🟡
 Lobotomize stuck villagers
 Set multiple Team settings at once
@@ -141,7 +141,7 @@ Smooth Teleports
 
 ## Airplane
 
-(as of <i>07/08/2023</i>)
+(as of <i>22/08/2023</i>)
 
 | Server |||
 |-|-|-|
@@ -191,7 +191,7 @@ Ignore lookups if closed | ⚪
 
 ## Patina
 
-(as of <i>07/08/2023</i>)
+(as of <i>22/08/2023</i>)
 
 | Server |||
 |-|-|-|
@@ -207,7 +207,7 @@ Remove VersionFetcher | 🟠
 don't create new random instance | 🟢
 relocate | 🟠
 fix decompile error | 🟡
-skip event if no listeners | 🟡
+skip event if no listeners | 🟢
 
 | API |||
 |-|-|-|
@@ -221,14 +221,14 @@ disable AnnotationTest | 🟡
 
 ## Pufferfish
 
-(as of <i>07/08/2023</i>)
+(as of <i>22/08/2023</i>)
 
 | Server |||
 |-|-|-|
 Pufferfish branding | 🟢
 Pufferfish Utils | 🟢
 Pufferfish Config and Command | 🟢
-Add SIMD utilities | 🟡
+Add SIMD utilities | 🟢
 Add Sentry
 Add option to disable books | 🟢
 Optimize entity coordinate key | 🟢
@@ -277,12 +277,12 @@ Add option to suppress null ID disconnections | 🟢
 Add Sentry
 Expose findClass for profiler
 Ignore lookups if closed | ⚪
-Add SIMD utilities | 🟡
+Add SIMD utilities | 🟢
 Optimize map rendering | 🟠
 
 ## Petal
 
-(as of <i>07/08/2023</i>)
+(as of <i>22/08/2023</i>)
 
 | Server |||
 |-|-|-|
