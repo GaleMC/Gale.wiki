@@ -20,30 +20,11 @@ If you only want to build the server .jar file yourself, without a plan to add o
 &nbsp;&nbsp;&nbsp;&nbsp;✔&nbsp; You must have installed Git (or a Git client like GitHub Desktop, Sourcetree or IntelliJ IDEA).\
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;You don't need to know how to use Git.
 
-&nbsp;&nbsp;&nbsp;&nbsp;✔&nbsp; *(Windows only)* On Windows: you should install WSL:
-
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;●&nbsp;&nbsp; Open PowerShell and type `wsl --install`\
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;●&nbsp;&nbsp; Open a wsl command line (type `wsl` into Start and press Enter)\
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;●&nbsp;&nbsp;Install Java JDK 17 on WSL by running this command in the WSL command window:\
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; `sudo apt-get update && sudo apt-get upgrade && sudo apt install openjdk-17-jdk openjdk-17-jre`\
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;●&nbsp;&nbsp; Do everything in this tutorial on WSL
-
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;(You can also just do everything on Windows itself, without using WSL, but it will be much much slower!)
-
 ## 1. Clone Gale to your machine
 
 First, you must clone the repository onto your own machine. There are two ways to do this:
 - with the `git init` command, or
 - with a Git client (for example GitHub Desktop, Sourcetree or IntelliJ IDEA)
-
-<table><tr><td>
-<br>
-&nbsp;&nbsp;&nbsp;&nbsp;ℹ️&nbsp;&nbsp;&nbsp; <i>(Windows only)</i> Remember that in the next steps, you should use a WSL command window&nbsp;&nbsp;&nbsp;&nbsp;
-<br>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; and a WSL directory like <code>\\wsl$\Ubuntu-20.04\home\martijn\minecraft_stuff\Gale</code>&nbsp;&nbsp;&nbsp;&nbsp;
-<br>
-&nbsp;
-</td></tr></table>
 
 ### With `git init`
 
@@ -101,4 +82,4 @@ First, you must clone the repository onto your own machine. There are two ways t
 
 - You can place the .jar file in the place of the normal vanilla or Paper jar, and run it!
 
-<sub>© Gale 2022</sub>
+<sub>© Gale 2023</sub>

@@ -13,6 +13,8 @@ This tutorial quickly shows you how to set up a fork of Gale so that you can mak
 
 &nbsp;&nbsp;&nbsp;&nbsp;✔&nbsp; You need to know how to open a command terminal and run commands
 
+&nbsp;&nbsp;&nbsp;&nbsp;✔&nbsp; You must have installed Git (or a Git client like GitHub Desktop, Sourcetree or IntelliJ IDEA).
+
 &nbsp;&nbsp;&nbsp;&nbsp;✔&nbsp; You need to know how to use Git.\
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; If you don't know Git, check out a tutorial online (for example [this one](https://www.youtube.com/watch?v=tRZGeaHPoaw)).\
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Specifically, you should know how to do an *interactive rebase* in Git: `git rebase -i`\
@@ -24,19 +26,6 @@ This tutorial quickly shows you how to set up a fork of Gale so that you can mak
 
 &nbsp;&nbsp;&nbsp;&nbsp;✔&nbsp; You must have installed [IntelliJ IDEA](https://www.jetbrains.com/idea/)\
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;(Other IDEs are much harder to use for this project)
-
-<!--&nbsp;&nbsp;&nbsp;&nbsp;✔&nbsp; You must have installed Git (or a Git client like GitHub Desktop, Sourcetree or IntelliJ IDEA)\
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;This tutorial will use [IntelliJ IDEA](https://www.jetbrains.com/idea/)-->
-
-&nbsp;&nbsp;&nbsp;&nbsp;✔&nbsp; *(Windows only)* On Windows: you should install WSL:
-
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;●&nbsp;&nbsp; Open PowerShell and type `wsl --install`\
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;●&nbsp;&nbsp; Open a wsl command line (type `wsl` into Start and press Enter)\
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;●&nbsp;&nbsp;Install Java JDK 17 on WSL by running this command in the WSL command window:\
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; `sudo apt-get update && sudo apt-get upgrade && sudo apt install openjdk-17-jdk openjdk-17-jre`\
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;●&nbsp;&nbsp; Do everything in this tutorial on WSL
-
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;(It is *possible* without WSL, but 100 things can go wrong, so I don't recommend it)
 
 ## 1. Fork the project
 
@@ -80,15 +69,6 @@ Setting up the project is not a one-click step, but it's pretty easy.
 
 - Choose the directory to place Gale in
   
-  <table><tr><td>
-  <br>
-  &nbsp;&nbsp;&nbsp;&nbsp;ℹ️&nbsp;&nbsp;&nbsp; <i>(Windows only)</i> Remember that you should use a WSL directory like&nbsp;&nbsp;&nbsp;&nbsp;
-  <br>
-  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; <code>\\wsl$\Ubuntu-20.04\home\martijn\minecraft_stuff\Gale</code>&nbsp;&nbsp;&nbsp;&nbsp;
-  <br>
-  &nbsp;
-  </td></tr></table>
-
 - **Clone**
 
 ## 2. Learn how Paperweight works
@@ -106,13 +86,6 @@ I will primarily use the command line below, except when setting up IntelliJ pro
 - In a command terminal, navigate to the `Gale` folder you just created\
   (if you type `ls` and you see a file called `.editorconfig` and a file called `gradlew`, you are in the right folder)
   
-  <table><tr><td>
-  <br>
-  &nbsp;&nbsp;&nbsp;&nbsp;ℹ️&nbsp;&nbsp;&nbsp; <i>(Windows only)</i> Remember that you should use a WSL command window&nbsp;&nbsp;&nbsp;&nbsp;
-  <br>
-  &nbsp;
-  </td></tr></table>
-
 - Run the following command: `./gradlew applyPatches`
   <table><tr><td>
   <br>
@@ -167,7 +140,6 @@ In that case, follow the below steps.\
   
   ![In the bottom of window, set the "Gradle JVM" to the correct Java installation](https://i.imgur.com/mz844Hj.png)
 
-  If you are on Windows and using WSL, you must select a Java installation on WSL.\
   If you don't see the right Java installation, choose **Add JDK...**
 
 - Choose **OK** to save the settings.\
