@@ -15,7 +15,7 @@ Below is a comparison with other forks. Gale aims to include good patches other 
 
 ## Mirai
 
-(as of <i>22/08/2023</i>)
+(as of <i>30/08/2023</i>)
 
 | Server |||
 |-|-|-|
@@ -111,7 +111,7 @@ Optimize `Math.round` and `Math.hypot` functions
 Faster Sheep.getOffspringColor | 🟢
 PaperPR Optimize VarInts | 🟢
 reduce work done by game event system | ⚪
-reduce sensor work | ⚪
+reduce sensor work | 🟢
 Configurable chat message signatures
 PaperPR Fix exact choice recipe book clicks | 🟢
 Fix MC-238526 | 🟢
@@ -141,7 +141,7 @@ Smooth Teleports
 
 ## Airplane
 
-(as of <i>22/08/2023</i>)
+(as of <i>30/08/2023</i>)
 
 | Server |||
 |-|-|-|
@@ -191,7 +191,7 @@ Ignore lookups if closed | ⚪
 
 ## Patina
 
-(as of <i>22/08/2023</i>)
+(as of <i>30/08/2023</i>)
 
 | Server |||
 |-|-|-|
@@ -221,7 +221,7 @@ disable AnnotationTest | 🟡
 
 ## Pufferfish
 
-(as of <i>22/08/2023</i>)
+(as of <i>30/08/2023</i>)
 
 | Server |||
 |-|-|-|
@@ -282,7 +282,7 @@ Optimize map rendering | 🟠
 
 ## Petal
 
-(as of <i>22/08/2023</i>)
+(as of <i>30/08/2023</i>)
 
 | Server |||
 |-|-|-|
@@ -290,4 +290,4 @@ conf: brand server to petal | 🟢
 feat: async path processing | ⚪
 feat: multithreaded tracker | ⚪
 feat: reduce work done by game event system | ⚪
-feat: reduce sensor work | ⚪
+feat: reduce sensor work | 🟢
