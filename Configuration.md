@@ -34,6 +34,22 @@ Global settings can be changed in `config/gale-global.yml`.
       <tr><td><i>Vanilla behavior</i></td><td>Lower is more like vanilla<br>(<code>20</code> is fine though, <code>1</code> is normally unnecessary)</td></tr>
       </table>
 
+    * #### `update-entity-line-of-sight`
+      The interval, given in ticks, at which to update whether one entity is within another entity's line of sight.
+\
+      If a value &leq; <code>0</code> is given, it will default to the same as Paper.
+
+      <table>
+      <tr><td></td><td><b>Default</b></td><td></td><td></td></tr>
+      <tr><td><b>Recommended&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></td><td><i>Gale</i></td><td><i>Paper</i></td><td><i>Vanilla</i></td></tr>
+      <tr><td><code>4</code></td><td><code>4</code></td><td><code>1</code></td><td><code>1</code></td></tr>
+      </table>
+      <table>
+      <tr><td><b>Values for goals</b></td><td></td></tr>
+      <tr><td><i>Optimization</i></td><td><code>10</code></td></tr>
+      <tr><td><i>Vanilla behavior</i></td><td><code>1</code></td></tr>
+      </table>
+
   * ### `use-xor-shift-random`
     Whether to use a [xor-shift random number generator](http://www.codeproject.com/Articles/9187/A-fast-equivalent-for-System-Random) instead of the Java default.
     * #### `auto-replenish-lootable-refill`
