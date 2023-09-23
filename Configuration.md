@@ -470,7 +470,7 @@ The default settings for each world can be set in `config/gale-world-defaults.ym
       <table>
       <tr><td></td><td><b>Default</b></td><td></td><td></td></tr>
       <tr><td><b>Recommended&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></td><td><i>Gale</i></td><td><i>Paper</i></td><td><i>Vanilla</i></td></tr>
-      <tr><td><code>60</code></td><td><code>60</code></td><td><code>0</code></td><td><code>0</code></td></tr>
+      <tr><td><code>60</code></td><td><code>60</code></td><td><code>200</code></td><td><code>0</code></td></tr>
       </table>
       <table>
       <tr><td><b>Values for goals</b></td><td></td></tr>
