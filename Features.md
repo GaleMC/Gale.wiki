@@ -37,14 +37,6 @@ Features originating from other projects are carefully verified and updated as p
     Leaf: part of <code>Optimize-SetLookAndInteract-and-NearestVisibleLiving.patch</code>
   </li>
   <li>
-    <i>Compute heuristic persistence reactively</i><br>
-    Compute a heuristic for whether mobs are persistent when conditions change, instead of every tick.
-  </li>
-  <li>
-    <i>Compute peaceful despawn reactively</i><br>
-    Compute whether to despawn non-peaceful mobs when conditions change, instead of every tick.
-  </li>
-  <li>
     <i>Delay canSee check in entity collisions</i><br>
     Perform other checks before <code>canSee</code>,
     because the latter is more expensive.<br>
@@ -55,6 +47,32 @@ Features originating from other projects are carefully verified and updated as p
     Leaf: part of <code>optimize-tickEffects.patch</code>
   </li>
   <li>
+    <i>Event-driven</i><br>
+    Update (and keep cached) values or take certain actions
+    when the underlying conditions change, instead of calculating the value
+    or considering the action every time it is requested.
+    <ul>
+      <li>
+        <i>Entity#playerPassengerCount</i>
+      </li>
+      <li>
+        <i>Mob#isLeashed</i>
+      </li>
+      <li>
+        <i>Mob#isPersistent</i>
+      </li>
+      <li>
+        <i>Mob#mustDespawnBecauseOfPeacefulDifficulty</i>
+      </li>
+      <li>
+        <i>Mob#requiresCustomPersistence</i>
+      </li>
+      <li>
+        <i>Mob#shouldDespawnInPeaceful</i>
+      </li>
+    </ul>
+  </li>
+  <li>
     <i>Inline player UUID comparison</i>
   </li>
   <li>
@@ -62,6 +80,44 @@ Features originating from other projects are carefully verified and updated as p
     Most mobs only ever target at most 1 entity (typically a nearby player or a mob farm bait entity)<br>
     so we create their sensing cache with an initial capacity of 2 instead of 16.<br>
     Leaf: <code>Initialize-line-of-sight-cache-with-low-capacity.patch</code>
+  </li>
+  <li>
+    <i>Local code optimization</i><br>
+    Make small, localized procedures faster.
+    <ul>
+      <li>
+        <i>DedicatedServer#getScaledTrackingDistance</i> (original by <a href="https://github.com/hayanesuru">hayanesuru</a>)<br>
+        Leaf: <code>Optimize-getScaledTrackingDistance.patch</code>
+      </li>
+      <li>
+        <i>EntityBasedExplosionDamageCalculator#getBlockExplosionResistance (reduce allocations)</i> (original by <a href="https://github.com/2No2Name">2No2Name</a>)<br>
+        Leaf: <code>Reduce-lambda-and-Optional-allocation-in-EntityBased.patch</code>
+      </li>
+      <li>
+        <i>EntityGetter#getNearestPlayer</i> (original by <a href="https://github.com/Taiyou06">Taiyou</a>)<br>
+        Leaf: <code>Slightly-optimise-getNearestPlayer.patch</code>
+      </li>
+      <li>
+        <i>GateBehavior#tickOrStop (remove stream)</i> (original by <a href="https://github.com/Taiyou06">Taiyou</a>)<br>
+        Leaf: <code>Remove-stream-in-GateBehavior.patch</code>
+      </li>
+      <li>
+        <i>LevelChunk#getBlockStateFinal</i>(original by <a href="https://github.com/hayanesuru">hayanesuru</a>)<br>
+        Leaf: <code>optimize-LevelChunk-getBlockStateFinal.patch</code>
+      </li>
+      <li>
+        <i>MobEffectUtil#getDigSpeedAmplification</i> (original by <a href="https://github.com/Taiyou06">Taiyou</a>)<br>
+        Leaf: <code>Optimise-MobEffectUtil-getDigSpeedAmplification.patch</code>
+      </li>
+      <li>
+        <i>MobSensor#checkForMobsNearby (remove stream)</i> (original by <a href="https://github.com/Taiyou06">Taiyou</a>)<br>
+        Leaf: <code>Remove-stream-in-MobSensor.patch</code>
+      </li>
+      <li>
+        <i>PatchedDataComponentMap#equals</i> (original by <a href="https://github.com/HaHaWTH">HaHaWTH</a>)<br>
+        Leaf: <code>Optimize-PatchedDataComponentMap-equals.patch</code>
+      </li>
+    </ul>
   </li>
   <li>
     <i>Minimize size of packed dirty synched entity data item list</i> (original by <a href="https://github.com/hayanesuru">hayanesuru</a>)<br>
@@ -85,10 +141,6 @@ Features originating from other projects are carefully verified and updated as p
     Leaf: <code>Optimize-matching-item-checks.patch</code>
   </li>
   <li>
-    <i>Optimize player passenger counting</i><br>
-    Updates player passenger count reactively, instead of calculating it every tick.
-  </li>
-  <li>
     <i>Optimize pushable selector</i> (original by <a href="https://github.com/OverwriteMC">OverwriteMC</a>)<br>
     Avoid duplicated <code>Bukkit#isPushable</code> check, already checked inside the <code>Bukkit#canCollideWithBukkit</code>.<br>
     Leaf: <code>Optimize-pushable-selector.patch</code>
@@ -100,6 +152,16 @@ Features originating from other projects are carefully verified and updated as p
   <li>
     <i>Optimize tag checks</i><br>
     Store the tags for each registry value in an efficient data structure.
+  </li>
+  <li>
+    <i>Pre-compute</i>
+    Pre-compute values instead of repeatedly computing them whenever needed.
+    <ul>
+      <li>
+        <i>Enchantment#matchingSlot</i><br>
+        Leaf: replaces <code>Remove-stream-in-matchingSlot.patch</code>
+      </li>
+    </ul>
   </li>
   <li>
     <i>Pre-compute biome fiddle table</i> (original by <a href="https://github.com/hayanesuru">hayanesuru</a>)<br>
@@ -131,6 +193,18 @@ Features originating from other projects are carefully verified and updated as p
     Leaf: <code>Reduce-RandomSource-instances.patch</code>
   </li>
   <li>
+    <i>Minimize evaluation work</i><br>
+    Minimize the total time cost of evaluations by re-ordering them from cheap to expensive,
+    or delaying conditionally needed calculations until it is certain their result is required.
+    <ul>
+      <li>
+        <i>RespawnAnchorBlock#explode</i> (original by <a href="https://github.com/Dreeam-qwq">Dreeam</a>)<br>
+        Compute <code>inWater</code> as late as possible.<br>
+        Leaf: part of <code>Optimize-respawn-anchor-explosion.patch</code>
+      </li>
+    </ul>
+  </li>
+  <li>
     <i>Replace division by multiplication</i> (original by <a href="https://github.com/2No2Name">2No2Name</a>)<br>
     Multiplication is faster than division in every environment.<br>
     Leaf: <code>Replace-division-by-multiplication-in-CubePointRange.patch</code>
@@ -138,6 +212,16 @@ Features originating from other projects are carefully verified and updated as p
   <li>
     <i>Skip Bukkit callEvent early if no listeners</i> (original by <a href="https://github.com/lilingfengdev">lilingfengdev</a>)<br>
     Leaf: <code>Skip-event-if-no-listeners.patch</code>
+  </li>
+  <li>
+    <i>Skip client-side code</i><br>
+    Do not perform actions server-side if the result is only used client-side.
+    <ul>
+      <li>
+        <i>Leashable#getLeashHolder</i> (original by <a href="https://github.com/wling-art">MrlingXD</a>)<br>
+        Leaf: <code>Optimize-getLeashHolder.patch</code>
+      </li>
+    </ul>
   </li>
   <li>
     <i>Skip cloning advancement criteria</i> (original by <a href="https://github.com/etil2jz">etil2jz</a>)<br>
@@ -191,6 +275,17 @@ Features originating from other projects are carefully verified and updated as p
     <i>Store seenBy in a fast-access format</i><br>
     Replace the <code>seenBy</code> set by a list (for fast iteration)
     and packed boolean array (for fast contains checks).
+  </li>
+  <li>
+    <i>Faster implementation for subclass</i><br>
+    Override a superclass method with a faster implementation
+    specific to the subclass.
+    <ul>
+      <li>
+        <i>LevelChunk#getBlockStateFinal</i>(original by <a href="https://github.com/hayanesuru">hayanesuru</a>)<br>
+        Leaf: part of <code>optimize-LevelChunk-getBlockStateFinal.patch</code>
+      </li>
+    </ul>
   </li>
   <li>
     <i>Update boss bar within tick</i> (original by <a href="https://github.com/jellysquid3">jellysquid3</a>)<br>
