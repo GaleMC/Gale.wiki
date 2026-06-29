@@ -212,7 +212,7 @@ Features originating from other projects are carefully verified and updated as p
         store a corresponding inverse entry in <code>CraftEntity.packedVisibilityInversions</code>,
         an efficient data structure in which each player is indexed by
         <code>CraftPlayer.packedVisibilityInversionsWordIndex</code> and <code>CraftPlayer.packedVisibilityInversionsWordMask</code>.<br>
-        This allows for fast lookups from <code>CraftPlayer#canSee()</code>.
+        This allows for fast lookups from <code>CraftPlayer.canSee()</code>.
       </li>
       <li>
         <i>EntityDataSerializers.SERIALIZERS</i><br>
@@ -318,7 +318,7 @@ Features originating from other projects are carefully verified and updated as p
       </li>
       <li>
         <i>Common BlockState predicates</i> (original by <a href="https://github.com/hayanesuru">hayanesuru</a>)<br>
-        Pre-computes some commonly tested predicates on <code>BlockState</code>s.<br>
+        Pre-compute some commonly tested predicates on <code>BlockState</code>s.<br>
         Leaf:
         <ul>
           <li>part of <code>Cache-block-state-tags.patch</code></li>
