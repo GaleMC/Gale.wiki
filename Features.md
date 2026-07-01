@@ -174,6 +174,12 @@ Features originating from other projects are carefully verified and updated as p
         <i>Entity.playerPassengerCount</i>
       </li>
       <li>
+        <i>Level.affectsSpawningSelectorPlayerCount</i>
+      </li>
+      <li>
+        <i>LivingEntity.isAlive</i>
+      </li>
+      <li>
         <i>Mob.isLeashed</i>
       </li>
       <li>
@@ -187,6 +193,9 @@ Features originating from other projects are carefully verified and updated as p
       </li>
       <li>
         <i>Mob.shouldDespawnInPeaceful</i>
+      </li>
+      <li>
+        <i>Player.affectsSpawningSelector</i>
       </li>
     </ul>
   </li>
@@ -355,3 +364,41 @@ Features originating from other projects are carefully verified and updated as p
     <sub><sup>Leaf: <code>Reduce-enderman-teleport-chunk-lookups.patch</code></sup></sub>
   </li>
 </ul>
+
+**Differences with Paper**
+
+Although Gale will normally have the same observable behavior as Paper, it does make some internal changes.
+
+Obviously, Gale modifies internal code (replaces existing code with faster alternatives).
+Some "plugins" do not just use the plugin API, but rely deeply on Paper internals,
+which are not even supported by Paper itself.
+These plugins typically break every Minecraft version, and they may break on Gale.
+We really try to support these plugins regardless, but there is a limit.
+As an example, we could never support a plugin that doesn't kill an entity via the API,
+but instead simply deletes it from the world using Minecraft internals without even marking it as dead
+or calling any events.
+
+There also exist some actual behavior differences, that really should not affect anyone. We explain these below for transparency. However, note that we are very open to removing these behavioral differences when they actually do affect any practical scenario.
+
+* *Exceptions when calling synchronous events with no listeners asynchronously*\
+  While rarely used, plugins can manually fire Bukkit events.
+  Obviously, it is not allowed to fire a synchronous event asynchronously.
+  Paper throws an Exception if a misbehaving plugin does so anyway.
+  Paper throws an Exception even when the event has no listeners (and so it would never have caused a problem).
+  Gale only throws the Exception if it would have caused a problem.
+  Even if a badly written plugin somehow decides to rely on Paper repeatedly throwing these Exceptions when the plugin makes forbidden calls,
+  there is no imaginable way that this could actually matter for events with no listeners.
+* *Floating-point operations*\
+  Floating-point operations are not precise.
+  For example, `16777217 + 1.0f - 1.0f` returns `16777215.0f`.
+  Any change in an expression may cause the result to slightly change.
+  However, these differences happen all the time, and no plugins or behaviors could ever rely
+  on floating-point errors not existing.
+  Notable exception: of course, world generation on Gale is guaranteed to be the exact same as on Paper.
+* *Random-based synchronous chunk loading*\
+  Some events in Minecraft target a random location,
+  with no regard for whether that location is loaded or not.
+  In some cases, this can lead to an ad-hoc synchronous chunk load,
+  which *really* hurts performance.
+  For events that no farm could ever depend on, Gale may choose to limit the choice to chunks that have already been loaded.
+  This can prevent some heavy lag spikes without any effect on gameplay.
