@@ -15,9 +15,14 @@ Features originating from other projects are carefully verified and updated as p
     Lazily compute values and cache them while they remain valid.
     <ul>
       <li>
+        <i>Enchantment.hashCode()</i>
+      </li>
+      <li>
         <i>Identifier.hashCode() and Identifier.toString()</i> (original by <a href="https://github.com/OverwriteMC">OverwriteMC</a>)<br>
-        Lazily cache <code>Identifier</code> <code>toString()</code> and <code>hashCode()</code>.<br>
         <sub><sup>Leaf: <code>Cache-identifier-toString-and-hash.patch</code></sup></sub>
+      </li>
+      <li>
+        <i>MapDecorationType.hashCode()</i>
       </li>
       <li>
         <i>NoiseBasedChunkGenerator.getSeaLevel()</i> (original by <a href="https://github.com/jaskarth">jaskarth</a>)<br>
@@ -26,9 +31,15 @@ Features originating from other projects are carefully verified and updated as p
         <sub><sup>Leaf: <code>Cache-world-generator-sea-level.patch</code></sup></sub>
       </li>
       <li>
+        <i>PaintingVariant.hashCode()</i>
+      </li>
+      <li>
         <i>SpecialDates.isHalloween()</i><br>
         Pre-compute the epoch milliseconds for the next Halloween, for faster comparison.<br>
         <sub><sup>Leaf: <code>Predict-Halloween.patch</code></sup></sub>
+      </li>
+      <li>
+        <i>TagKey.hashCode()</i>
       </li>
     </ul>
   </li>
@@ -170,6 +181,35 @@ Features originating from other projects are carefully verified and updated as p
     when the underlying conditions change, instead of calculating the value
     or considering the action every time it is requested.
     <ul>
+      <li>
+        Supporting <i>Optimize Mob.checkDespawn - Pre-check for removeWhenFarAway()</i>
+        <ul>
+          <li>
+            <i>AbstractFish.canRemoveWhenFarAway</i>
+          </li>
+          <li>
+            <i>Axolotl.canRemoveWhenFarAway</i>
+          </li>
+          <li>
+            <i>Cat.canRemoveWhenFarAway</i>
+          </li>
+          <li>
+            <i>Chicken.canRemoveWhenFarAway</i>
+          </li>
+          <li>
+            <i>Ocelot.canRemoveWhenFarAway</i>
+          </li>
+          <li>
+            <i>Piglin.canRemoveWhenFarAway</i>
+          </li>
+          <li>
+            <i>Raider.canRemoveWhenFarAway</i>
+          </li>
+          <li>
+            <i>ZombieVillager.canRemoveWhenFarAway</i>
+          </li>
+        </ul>
+      </li>
       <li>
         <i>Entity.playerPassengerCount</i>
       </li>
@@ -316,6 +356,10 @@ Features originating from other projects are carefully verified and updated as p
         <sub><sup>Leaf: <code>Replace-division-by-multiplication-in-CubePointRange.patch</code></sup></sub>
       </li>
     </ul>
+  </li>
+  <li>
+    <i>Optimize Mob.checkDespawn</i><br>
+    Optimize the contents and calling of <code>Mob.checkDespawn</code> method in various ways.
   </li>
   <li>
     <i>Pre-compute</i><br>
