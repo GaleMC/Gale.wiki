@@ -15,6 +15,12 @@ Features originating from other projects are carefully verified and updated as p
     Lazily compute values and cache them while they remain valid.
     <ul>
       <li>
+        <i>BiomeManager.getBiome()</i> (original by <a href="https://github.com/hayanesuru">hayanesuru</a>)<br>
+        Caches biomes requested with <code>Level.getBiome()</code>, excluding Bukkit API calls.
+        This caches results for mob spawning, villager breeding, advancement triggers and more.<br>
+        <sub><sup>Leaf: part of <code>cache-biome-for-mob-spawning-and-advancements.patch</code></sup></sub>
+      </li>
+      <li>
         <i>Enchantment.hashCode()</i>
       </li>
       <li>
@@ -133,6 +139,10 @@ Features originating from other projects are carefully verified and updated as p
         <sub><sup>Leaf: part of <code>Optimize-respawn-anchor-explosion.patch</code></sup></sub>
       </li>
       <li>
+        <i>SecondaryPoiSensor.doTick() (skip secondary POI sensor if absent)</i> (original by <a href="https://github.com/2No2Name">2No2Name</a>)<br>
+        <sub><sup>Leaf: part of <code>Skip-secondary-POI-sensor-if-absent.patch</code></sup></sub>
+      </li>
+      <li>
         <i>SetLookAndInteract.create()</i> (original by <a href="https://github.com/Taiyou06">Taiyou</a>)<br>
         Check type before computing distance, because the latter is more expensive.<br>
         <sub><sup>Leaf: part of <code>Optimize-SetLookAndInteract-and-NearestVisibleLiving.patch</code></sup></sub>
@@ -182,7 +192,7 @@ Features originating from other projects are carefully verified and updated as p
     or considering the action every time it is requested.
     <ul>
       <li>
-        Supporting <i>Optimize Mob.checkDespawn - Pre-check for removeWhenFarAway()</i>
+        Supporting <i>Optimize Mob.checkDespawn</i>
         <ul>
           <li>
             <i>AbstractFish.canRemoveWhenFarAway</i>
@@ -195,6 +205,12 @@ Features originating from other projects are carefully verified and updated as p
           </li>
           <li>
             <i>Chicken.canRemoveWhenFarAway</i>
+          </li>
+          <li>
+            <i>Mob.despawnRanges</i>
+          </li>
+          <li>
+            <i>Mob.despawnRangeShape</i>
           </li>
           <li>
             <i>Ocelot.canRemoveWhenFarAway</i>
@@ -381,8 +397,12 @@ Features originating from other projects are carefully verified and updated as p
         </ul>
       </li>
       <li>
-        <i>Enchantment.matchingSlot()</i><br>
+        <i>CubePointRange.size</i><br>
+        Replace <code>CubePointRange.parts</code> by <code>CubePointRange.size</code>.<br>
         <sub><sup>Leaf: replaces <code>Remove-stream-in-matchingSlot.patch</code></sup></sub>
+      <li>
+        <i>Enchantment.matchingSlot()</i><br>
+        <sub><sup>Leaf: <code>Replace-parts-by-size-in-CubePointRange.patch</code></sup></sub>
       </li>
       <li>
         <i>Registry tags</i><br>
