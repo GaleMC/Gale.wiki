@@ -1,5 +1,5 @@
 All included features are listed below.\
-Features originating from other projects are carefully verified and updated as part of Gale.
+All features, regardless of their original author, are carefully verified and updated.
 
 <ul>
   <!--<li>
@@ -207,6 +207,9 @@ Features originating from other projects are carefully verified and updated as p
             <i>Chicken.canRemoveWhenFarAway</i>
           </li>
           <li>
+            <i>Mob.checkDespawnPlayerTrackingMode</i>
+          </li>
+          <li>
             <i>Mob.despawnRanges</i>
           </li>
           <li>
@@ -308,6 +311,10 @@ Features originating from other projects are carefully verified and updated as p
       <li>
         <i>Add equality check to ItemStack.isSameItem...()</i><br>
         <sub><sup>Leaf: <code>Optimize-matching-item-checks.patch</code></sup></sub>
+      </li>
+      <li>
+        <i>BiomeManager.getBiome()</i><br>
+        Aggressively inline this method.
       </li>
       <li>
         <i>DedicatedServer.getScaledTrackingDistance()</i> (original by <a href="https://github.com/hayanesuru">hayanesuru</a>)<br>
@@ -429,20 +436,24 @@ Features originating from other projects are carefully verified and updated as p
   </li>
 </ul>
 
-**Differences with Paper**
+### Differences with Paper
 
-Although Gale will normally have the same observable behavior as Paper, it does make some internal changes.
+#### Plugins that don't follow the API
 
-Obviously, Gale modifies internal code (replaces existing code with faster alternatives).
-Some "plugins" do not just use the plugin API, but rely deeply on Paper internals,
-which are not even supported by Paper itself.
-These plugins typically break every Minecraft version, and they may break on Gale.
-We really try to support these plugins regardless, but there is a limit.
-As an example, we could never support a plugin that doesn't kill an entity via the API,
-but instead simply deletes it from the world using Minecraft internals without even marking it as dead
-or calling any events.
+Gale changes do not affect plugins. All changes are purely internal.
 
-There also exist some actual behavior differences, that really should not affect anyone. We explain these below for transparency. However, note that we are very open to removing these behavioral differences when they actually do affect any practical scenario.
+However, some plugins do not just use the plugin API, but rely very deeply on specific server internals.
+These plugins typically break after every Minecraft version.
+
+If such a plugin breaks on Gale, it's not our fault. Still, we really try to support these plugins regardless. In the rare case that you need such a plugin, you can switch back to Paper in an instant.
+
+#### Practical considerations
+
+Some differences with Paper do actually exist.
+They exist because of pragmatic choices that had to be made.
+We include this section to be transparent about them.
+We are confident that they do not affect you.
+If they do, we will remove them.
 
 * *Exceptions when calling synchronous events with no listeners asynchronously*\
   While rarely used, plugins can manually fire Bukkit events.
