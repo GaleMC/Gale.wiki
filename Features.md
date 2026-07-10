@@ -54,6 +54,9 @@ All features, regardless of their original author, are carefully verified and up
     Use an optimal collection type (such as one from <code>it.unimi.dsi.fastutil</code>, or a linked map for fast iteration), potentially initialized with a specific capacity.
     <ul>
       <li>
+        <i>BlockState-keyed</i>
+      </li>
+      <li>
         <i>ChunkMap.entityMap</i><br>
         Using a linked map is nearly equivalent to the non-linked map,
         but slightly faster in practice due to the frequency of full iterations.<br>
@@ -125,6 +128,9 @@ All features, regardless of their original author, are carefully verified and up
         Sort the checks in <code>LivingEntity.tryAddFrost()</code>
         in ascending order of cost.<br>
         <sub><sup>Leaf: <code>Check-frozen-ticks-before-landing-block.patch</code></sup></sub>
+      </li>
+      <li>
+        <i>PoiTypes.forState() (skip Optional creation)</i>
       </li>
       <li>
         <i>Raid.updateBossbar()</i> (original by <a href="https://github.com/jellysquid3">jellysquid3</a>)<br>
@@ -207,13 +213,10 @@ All features, regardless of their original author, are carefully verified and up
             <i>Chicken.canRemoveWhenFarAway</i>
           </li>
           <li>
+            <i>Entity.isInTickList</i>
+          </li>
+          <li>
             <i>Mob.checkDespawnPlayerTrackingMode</i>
-          </li>
-          <li>
-            <i>Mob.despawnRanges</i>
-          </li>
-          <li>
-            <i>Mob.despawnRangeShape</i>
           </li>
           <li>
             <i>Ocelot.canRemoveWhenFarAway</i>
@@ -263,6 +266,9 @@ All features, regardless of their original author, are carefully verified and up
     Override a superclass method with a faster implementation
     specific to the subclass.
     <ul>
+      <li>
+        <i>BlockBehaviour.BlockStateBase.is(Block)</i>
+      </li>
       <li>
         <i>LevelChunk.getSectionIndex()</i>(original by <a href="https://github.com/hayanesuru">hayanesuru</a>)<br>
         <sub><sup>Leaf: part of <code>optimize-LevelChunk-getBlockStateFinal.patch</code></sup></sub>
@@ -412,10 +418,16 @@ All features, regardless of their original author, are carefully verified and up
         <sub><sup>Leaf: <code>Replace-parts-by-size-in-CubePointRange.patch</code></sup></sub>
       </li>
       <li>
+        <i>PoiTypes.forState()</i>
+      </li>
+      <li>
         <i>Registry tags</i><br>
         Pre-compute the tags for each registry element and store them in <code>Holder.tagsBitSet</code>,
         an efficient data structure in which each tag is indexed by
         <code>TagKey.indexInRegistryWordIndex</code> and <code>TagKey.indexInRegistryWordIndex</code>.
+      </li>
+      <li>
+        <i>WalkNodeEvaluator.getPathTypeFromState()</i>
       </li>
     </ul>
   </li>
@@ -445,7 +457,9 @@ Gale changes do not affect plugins. All changes are purely internal.
 However, some plugins do not just use the plugin API, but rely very deeply on specific server internals.
 These plugins typically break after every Minecraft version.
 
-If such a plugin breaks on Gale, it's not our fault. Still, we really try to support these plugins regardless. In the rare case that you need such a plugin, you can switch back to Paper in an instant.
+If such a plugin breaks on Gale, it's not our fault.
+Still, we really try to support these plugins regardless.
+In the rare case that a plugin can not be supported and you need it, you can switch back to Paper in an instant.
 
 #### Practical considerations
 
@@ -463,6 +477,10 @@ If they do, we will remove them.
   Gale only throws the Exception if it would have caused a problem.
   Even if a badly written plugin somehow decides to rely on Paper repeatedly throwing these Exceptions when the plugin makes forbidden calls,
   there is no imaginable way that this could actually matter for events with no listeners.
+* *Bugs in Paper*\
+  If there is a bug in Paper, we may fix it accidentally just from the replacing of that piece of code.
+  An example of this is non-spherical despawn ranges (which do not exist by default, but they are possible with the right Paper configuration): they are very slightly bugged in Paper.
+  We only fix bugs if they don't have any effect on farms: if fixing a bug can break a farm, we will not fix it.
 * *Floating-point operations*\
   Floating-point operations are not precise.
   For example, `16777217 + 1.0f - 1.0f` returns `16777215.0f`.
