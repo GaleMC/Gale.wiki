@@ -28,6 +28,9 @@ All features, regardless of their original author, are carefully verified and up
         <sub><sup>Leaf: <code>Cache-identifier-toString-and-hash.patch</code></sup></sub>
       </li>
       <li>
+        <i>ItemLore.hashCode()</i>
+      </li>
+      <li>
         <i>MapDecorationType.hashCode()</i>
       </li>
       <li>
@@ -77,6 +80,22 @@ All features, regardless of their original author, are carefully verified and up
         </ul>
       </li>
       <li>
+        <i>CraftServer.getWorlds() (use fastutil)</i> (original by <a href="https://github.com/HaHaWTH">HaHaWTH</a>)<br>
+        <sub><sup>Leaf: <code>Faster-CraftServer-getworlds-list-creation.patch</code></sup></sub>
+      </li>
+      <li>
+        <i>CraftServer.spawnCategoryLimit (use array)</i> (original by <a href="https://github.com/hayanesuru">hayanesuru</a>)<br>
+        <sub><sup>Leaf: part of <code>optimize-mob-spawning.patch</code></sup></sub>
+      </li>
+      <li>
+        <i>CraftServer.worlds (use fastutil)</i> (original by <a href="https://github.com/Taiyou06">Taiyou</a>)<br>
+        <sub><sup>Leaf: <code>Replace-world-map-with-optimized-collection.patch</code></sup></sub>
+      </li>
+      <li>
+        <i>CraftWorld.spawnCategoryLimit (use array)</i> (original by <a href="https://github.com/hayanesuru">hayanesuru</a>)<br>
+        <sub><sup>Leaf: part of <code>optimize-mob-spawning.patch</code></sup></sub>
+      </li>
+      <li>
         <i>MobCounts.counts (use array)</i> (original by <a href="https://github.com/ishland">ishland</a>)<br>
         <sub><sup>Leaf: <code>Store-mob-counts-in-an-array.patch</code></sup></sub>
       </li>
@@ -87,7 +106,7 @@ All features, regardless of their original author, are carefully verified and up
         <sub><sup>Leaf: <code>Initialize-line-of-sight-cache-with-low-capacity.patch</code></sup></sub>
       </li>
       <li>
-        <i>ServerHandshakePacketListenerImpl.throttleTracker</i><br>
+        <i>ServerHandshakePacketListenerImpl.throttleTracker (use fastutil)</i><br>
         <sub><sup>Leaf: <code>Replace-throttle-tracker-map-with-optimized-collecti.patch</code></sup></sub>
       </li>
       <li>
@@ -107,6 +126,9 @@ All features, regardless of their original author, are carefully verified and up
       <li>
         <i>Check ticks frozen difference only once</i> (original by <a href="https://github.com/hayanesuru">hayanesuru</a>)<br>
         <sub><sup>Leaf: <code>Only-update-frozen-ticks-if-changed.patch</code></sup></sub>
+      </li>
+      <li>
+        <i>ItemLore.styledLines (computed only when used)</i>
       </li>
       <li>
         <i>EntitySelector.pushableBy()</i> (original by <a href="https://github.com/OverwriteMC">OverwriteMC</a>)<br>
@@ -131,6 +153,9 @@ All features, regardless of their original author, are carefully verified and up
       </li>
       <li>
         <i>PoiTypes.forState() (skip Optional creation)</i>
+      </li>
+      <li>
+        <i>Predicates matches() (exit early if no requirements)</i>
       </li>
       <li>
         <i>Raid.updateBossbar()</i> (original by <a href="https://github.com/jellysquid3">jellysquid3</a>)<br>
@@ -188,6 +213,20 @@ All features, regardless of their original author, are carefully verified and up
         Check targeting range before computing visibility distance,
         because the latter is more expensive.<br>
         <sub><sup>Leaf: <code>Check-targeting-range-before-getting-visibility.patch</code></sup></sub>
+      </li>
+    </ul>
+  </li>
+  <li>
+    <i>Don't load chunks synchronously</i><br>
+    Avoid loading chunks synchronously, but only if it doesn't affect gameplay behavior.
+    <ul>
+      <li>
+        <i>Enderman teleport</i> (original by <a href="https://github.com/PaulBGD">PaulBGD</a>)<br>
+        <sub><sup>Leaf: <code>Reduce-enderman-teleport-chunk-lookups.patch</code></sup></sub>
+      </li>
+      <li>
+        <i>Phantom spawn</i> (original by <a href="https://github.com/PureGero">PureGero</a>)<br>
+        <sub><sup>Leaf: <code>Don-t-load-chunks-to-spawn-phantoms.patch</code></sup></sub>
       </li>
     </ul>
   </li>
@@ -268,6 +307,9 @@ All features, regardless of their original author, are carefully verified and up
     <ul>
       <li>
         <i>BlockBehaviour.BlockStateBase.is(Block)</i>
+      </li>
+      <li>
+        <i>ItemLore.equals() (skip styledLines)</i>
       </li>
       <li>
         <i>LevelChunk.getSectionIndex()</i>(original by <a href="https://github.com/hayanesuru">hayanesuru</a>)<br>
@@ -399,6 +441,9 @@ All features, regardless of their original author, are carefully verified and up
         <sub><sup>Leaf: part of <code>cache-biome-for-mob-spawning-and-advancements.patch</code></sup></sub>
       </li>
       <li>
+        <i>BlockBehaviour.hasBlockEntity()</i>
+      </li>
+      <li>
         <i>Common BlockState predicates</i> (original by <a href="https://github.com/hayanesuru">hayanesuru</a>)<br>
         Pre-compute some commonly tested predicates on <code>BlockState</code>s.<br>
         Leaf:
@@ -442,10 +487,6 @@ All features, regardless of their original author, are carefully verified and up
       </li>
     </ul>
   </li>
-  <li>
-    <i>Skip enderman teleport if requires main thread chunk load</i> (original by <a href="https://github.com/PaulBGD">PaulBGD</a>)<br>
-    <sub><sup>Leaf: <code>Reduce-enderman-teleport-chunk-lookups.patch</code></sup></sub>
-  </li>
 </ul>
 
 ### Differences with Paper
@@ -480,18 +521,27 @@ If they do, we will remove them.
 * *Bugs in Paper*\
   If there is a bug in Paper, we may fix it accidentally just from the replacing of that piece of code.
   An example of this is non-spherical despawn ranges (which do not exist by default, but they are possible with the right Paper configuration): they are very slightly bugged in Paper.
-  We only fix bugs if they don't have any effect on farms: if fixing a bug can break a farm, we will not fix it.
+  We only fix bugs if they don't have any observable effect: if fixing a bug can break a farm, we will not fix it.
 * *Floating-point operations*\
   Floating-point operations are not precise.
   For example, `16777217 + 1.0f - 1.0f` returns `16777215.0f`.
   Any change in an expression may cause the result to slightly change.
   However, these differences happen all the time, and no plugins or behaviors could ever rely
   on floating-point errors not existing.
-  Notable exception: of course, world generation on Gale is guaranteed to be the exact same as on Paper.
+  Of course, world generation on Gale is guaranteed to be the exact same as on Paper.
 * *Random-based synchronous chunk loading*\
   Some events in Minecraft target a random location,
   with no regard for whether that location is loaded or not.
-  In some cases, this can lead to an ad-hoc synchronous chunk load,
+  In some cases, this can lead to a sudden synchronous chunk load,
   which *really* hurts performance.
   For events that no farm could ever depend on, Gale may choose to limit the choice to chunks that have already been loaded.
   This can prevent some heavy lag spikes without any effect on gameplay.
+
+### Why not PR to Paper?
+
+Actually, the large majority of features in Gale have been submitted to Paper.
+
+Many have been merged over time, but many are also either still stuck in consideration or have been rejected.
+In most cases, the reason is that to the Paper maintainers, the future maintenance cost outweighs the benefits.
+That is very understandable: sometimes we as Gale authors also must drop a change when the maintenance becomes too high or the benefits too small.
+Some PRs to Paper have been approved on their merits, but not merged, with the explicit feedback that they are better placed in a fork than in Paper itself.
